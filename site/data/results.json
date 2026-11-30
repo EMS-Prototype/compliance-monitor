@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T13:41:03+00:00",
-  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/46268631508",
+  "generated_at": "2026-11-30T15:58:18+00:00",
+  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/46456255831",
   "summary": {
     "sources": 4,
     "ok": 4,
     "blocked": 0,
     "error": 0,
-    "pending_changes": 54
+    "pending_changes": 56
   },
   "sources": [
     {
@@ -17,11 +17,11 @@
       "url": "https://www.fssai.gov.in/notifications.php",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-11-29T13:40:52+00:00",
+      "last_checked_at": "2026-11-30T15:58:07+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-11-29T13:40:52+00:00",
-        "line_count": 176,
+        "taken_at": "2026-11-30T15:58:07+00:00",
+        "line_count": 178,
         "lines": [
           "मेन्यू",
           "उपभोक्ता",
@@ -57,16 +57,16 @@
           "तिथि",
           "डाउनलोड करें",
           "1",
-          "खाद्य सुरक्षा और मानक (लेबलिंग और प्रदर्शन) दूध के लोगो के ग्राफिक विनिर्देशों से संबंधित दूसरा संशोधन विनियम, 2026",
-          "06-11-2026",
-          "पीडीएफ [0.77 एमबी]",
+          "बहुस्तरीय पैकेजिंग में रासायनिक रूप से पुनर्नवीनीकरण पॉलीओलिफिन और पुनर्नवीनीकरण पॉलीमेरिक सामग्री से संबंधित प्रावधान के संबंध में खाद्य सुरक्षा और मानक पैकेजिंग संशोधन विनियम, 2026 का मसौदा",
+          "02-11-2026",
+          "पीडीएफ [0.53 एमबी]",
+          "टिप्पणियाँ और सुझाव प्रस्तुत करने के लिए प्रारूप",
           "2",
-          "एफ. एस. एस. अधिनियम की धारा 43 (1) के तहत एन. ए. बी. एल. मान्यता प्राप्त प्रयोगशालाओं की राजपत्र अधिसूचना",
-          "05-11-2026"
+          "खाद्य सुरक्षा और मानक (लेबलिंग और प्रदर्शन) दूध के लोगो के ग्राफिक विनिर्देशों से संबंधित दूसरा संशोधन विनियम, 2026"
         ],
-        "screenshot": "snaps/s1_20261129T134052065449.jpg"
+        "screenshot": "snaps/s1_20261130T155807180179.jpg"
       },
-      "pending_changes": 25,
+      "pending_changes": 26,
       "handoffs": []
     },
     {
@@ -77,7 +77,7 @@
       "url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-11-29T13:40:58+00:00",
+      "last_checked_at": "2026-11-30T15:58:13+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-02T12:27:30+00:00",
@@ -137,11 +137,11 @@
       "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-11-29T13:41:02+00:00",
+      "last_checked_at": "2026-11-30T15:58:17+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-11-29T13:41:02+00:00",
-        "line_count": 779,
+        "taken_at": "2026-11-30T15:58:17+00:00",
+        "line_count": 788,
         "lines": [
           "Skip to main content",
           "Not Pressed",
@@ -165,6 +165,11 @@
           "Index to RBI Circulars",
           "Circulars Withdrawn",
           "NOTIFICATIONS",
+          "Nov 30, 2026",
+          "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026 223 kb",
+          "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026 156 kb",
+          "Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025) 126 kb",
+          "Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 350 kb",
           "Nov 27, 2026",
           "Reserve Bank of India (Payment Banks - Know Your Customer) Amendment Directions, 2026 242 kb",
           "Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026 242 kb",
@@ -177,16 +182,11 @@
           "Reserve Bank of India (Digital Payments – Card-based transaction) Directions, 2026 433 kb",
           "Section 42(1) of the Reserve Bank of India Act, 1934 - Change in Daily Minimum Cash Reserve Maintenance Requirement 223 kb",
           "Nov 26, 2026",
-          "Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Amendment of 01 Entry 270 kb",
-          "Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Amendment of 81 entries 222 kb",
-          "Nov 23, 2026",
-          "Reserve Bank of India (All India Financial Institutions - Securitisation Transactions) Amendment Directions, 2026 416 kb",
-          "Reserve Bank of India (Non-Banking Financial Companies - Securitisation Transactions) Amendment Directions, 2026 419 kb",
-          "Reserve Bank of India (Small Finance Banks - Securitisation Transactions) Amendment Directions, 2026 408 kb"
+          "Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Amendment of 01 Entry 270 kb"
         ],
-        "screenshot": "snaps/s3_20261129T134102507578.jpg"
+        "screenshot": "snaps/s3_20261130T155817139753.jpg"
       },
-      "pending_changes": 27,
+      "pending_changes": 28,
       "handoffs": []
     },
     {
@@ -197,7 +197,7 @@
       "url": "https://en.wikipedia.org/wiki/Goods_and_services_tax_(India)",
       "selector": "#mw-content-text",
       "status": "ok",
-      "last_checked_at": "2026-11-29T13:41:03+00:00",
+      "last_checked_at": "2026-11-30T15:58:18+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-28T13:26:13+00:00",
@@ -251,6 +251,24 @@
     }
   ],
   "changes": [
+    {
+      "id": 56,
+      "source_id": 3,
+      "source_name": "RBI notifications",
+      "detected_at": "2026-11-30T15:58:17+00:00",
+      "summary": "18 line(s) added, 9 removed. Added: Nov 30, 2026 | Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026 223 kb | Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026 156 kb Removed: Oct 30, 2026 | Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1988 (2011) Taliban Sanctions List: Amendment of 05 Entries 255 kb | Last Updated On: Nov 28, 2026",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -22,2 +22,7 @@\n NOTIFICATIONS\n+Nov 30, 2026\n+Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026 223 kb\n+Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026 156 kb\n+Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025) 126 kb\n+Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 350 kb\n Nov 27, 2026\n@@ -47,4 +52,2 @@\n Foreign Exchange Management (Export and Import of Goods and Services) (Second Amendment) Regulations, 2026 132 kb\n-Oct 30, 2026\n-Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1988 (2011) Taliban Sanctions List: Amendment of 05 Entries 255 kb\n 2026\n@@ -61,4 +64,4 @@\n Back to previous page\n-Last Updated On: Nov 28, 2026\n-MORE LINKS :\n+Last Updated On: Nov 30, 2026\n+MORE LINKS\n Bank Holidays\n@@ -79,3 +82,3 @@\n RBI Kehta Hai\n-RBI’s Vision and Values (652 KB)\n+RBI’s Vision and Values (652 kb)\n Right to Information Act\n@@ -92,3 +95,3 @@\n Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in\n-Website last updated date: Nov 28, 2026\n+Website last updated date: Nov 30, 2026\n Web Information Manager\n@@ -201,2 +204,10 @@\n LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx\n+LINK: Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13772&Mode=0\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT319FD2C87C4147E488DA7D8B56B8A007A9E.PDF\n+LINK: Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13771&Mode=0\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT318467DF6D94835493AAE771B18E92295FB.PDF\n+LINK: Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025) -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13770&Mode=0\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/317NT618B4E4FC2484F6EAC2C55C8885BA5C8.PDF\n+LINK: Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13769&Mode=0\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/480MD2CA163844BCE48D289AAA0874E148BB3.PDF\n LINK: Reserve Bank of India (Payment Banks - Know Your Customer) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13768&Mode=0\n@@ -239,4 +250,2 @@\n LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/FEMA23RA03112026F5D7706996DD3493DAD9E0899C64D4793.PDF\n-LINK: Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1988 (2011) Taliban Sanctions List: Amendment of 05 Entries -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13749&Mode=0\n-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT30314AC275308034E98A5E239A91CEAA5A7.PDF\n LINK: 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#\n@@ -764,3 +773,3 @@\n LINK: RBI Kehta Hai -> https://rbikehtahai.rbi.org.in/\n-LINK: RBI’s Vision and Values (652 KB) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf\n+LINK: RBI’s Vision and Values (652 kb) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf\n LINK: Right to Information Act -> https://www.rbi.org.in/Scripts/Righttoinfoact.aspx"
+    },
+    {
+      "id": 55,
+      "source_id": 1,
+      "source_name": "FSSAI notifications",
+      "detected_at": "2026-11-30T15:58:07+00:00",
+      "summary": "8 line(s) added, 7 removed. Added: बहुस्तरीय पैकेजिंग में रासायनिक रूप से पुनर्नवीनीकरण पॉलीओलिफिन और पुनर्नवीनीकरण पॉलीमेरिक सामग्री से संबंधित प्रावधान के संबंध में खाद्य सुरक्षा और मानक पैकेजिंग संशोधन विनियम, 2026 का मसौदा | 02-11-2026 | पीडीएफ [0.53 एमबी] Removed: एफ. एस. एस. अधिनियम/नियमों/विनियमों के अनुरूप नमूनों के विश्लेषण, विश्लेषण की विधि और परीक्षण रिपोर्ट प्रारूपों के लिए समय-सीमा से संबंधित खाद्य सुरक्षा और मानकों (प्रयोगशाला और नमूना विश्लेषण) संशोधन विनियम, 2026 की राजपत्र अधिसूचना | 18-09-2026 | पीडीएफ [0.76 एमबी]",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -34,2 +34,7 @@\n 1\n+बहुस्तरीय पैकेजिंग में रासायनिक रूप से पुनर्नवीनीकरण पॉलीओलिफिन और पुनर्नवीनीकरण पॉलीमेरिक सामग्री से संबंधित प्रावधान के संबंध में खाद्य सुरक्षा और मानक पैकेजिंग संशोधन विनियम, 2026 का मसौदा\n+02-11-2026\n+पीडीएफ [0.53 एमबी]\n+टिप्पणियाँ और सुझाव प्रस्तुत करने के लिए प्रारूप\n+2\n खाद्य सुरक्षा और मानक (लेबलिंग और प्रदर्शन) दूध के लोगो के ग्राफिक विनिर्देशों से संबंधित दूसरा संशोधन विनियम, 2026\n@@ -37,3 +42,3 @@\n पीडीएफ [0.77 एमबी]\n-2\n+3\n एफ. एस. एस. अधिनियम की धारा 43 (1) के तहत एन. ए. बी. एल. मान्यता प्राप्त प्रयोगशालाओं की राजपत्र अधिसूचना\n@@ -41,3 +46,3 @@\n पीडीएफ [0.73 एमबी]\n-3\n+4\n 6 महीने की उम्र तक के शिशुओं के लिए सुक्रोज और फ्रुक्टोज के प्रतिबंध से संबंधित खाद्य सुरक्षा और मानक (शिशु पोषण के लिए खाद्य पदार्थ) संशोधन विनियम, 2026 का मसौदा\n@@ -46,3 +51,3 @@\n टिप्पणियाँ और सुझाव भेजने के लिए प्रारूप\n-4\n+5\n चाय में कीटनाशक अवशेषों के एम. आर. एल. से संबंधित खाद्य सुरक्षा और मानक (संदूषक, विषाक्त पदार्थ और अवशेष) संशोधन विनियम, 2026 का मसौदा\n@@ -52,3 +57,3 @@\n ऑनलाइन टिप्पणियां\n-5\n+6\n एफ. एस. एस. अधिनियम की धारा 43 (1) के तहत एन. ए. बी. एल. मान्यता प्राप्त प्रयोगशालाओं की राजपत्र अधिसूचना\n@@ -56,3 +61,3 @@\n पीडीएफ [0.60 एमबी]\n-6\n+7\n शाकाहारी खाद्य उत्पादों के लिए निर्यातक देशों के मान्यता प्राप्त अधिकारियों द्वारा जारी किए जाने वाले प्रमाण पत्र से संबंधित खाद्य सुरक्षा और मानक (शाकाहारी खाद्य पदार्थ) संशोधन विनियम, 2026 की राजपत्र अधिसूचना\n@@ -60,3 +65,3 @@\n पीडीएफ [0.79 एमबी]\n-7\n+8\n एफ. एस. एस. अधिनियम की धारा 37 के साथ पठित धारा 10 की उप-धारा 5 के तहत फोर्टिफाइड राइस कर्नल के लिए अधिसूचित खाद्य सुरक्षा अधिकारियों की अधिसूचना रद्द करने के संबंध में राजपत्र अधिसूचना\n@@ -64,3 +69,3 @@\n पीडीएफ [0.58 एमबी]\n-8\n+9\n केंद्रीय सलाहकार समिति के संबंध में राजपत्र अधिसूचना\n@@ -68,3 +73,3 @@\n पीडीएफ [0.60 एमबी]\n-9\n+10\n मसौदा खाद्य सुरक्षा और मानक (बिक्री पर निषेध और प्रतिबंध) संशोधन विनियम, 2026 दूध से प्राप्त नहीं होने वाले घटकों से बने पनीर के प्रतिबंध से संबंधित है\n@@ -73,7 +78,3 @@\n टिप्पणियाँ और सुझाव प्रस्तुत करने के लिए प्रारूप\n-10\n-एफ. एस. एस. अधिनियम/नियमों/विनियमों के अनुरूप नमूनों के विश्लेषण, विश्लेषण की विधि और परीक्षण रिपोर्ट प्रारूपों के लिए समय-सीमा से संबंधित खाद्य सुरक्षा और मानकों (प्रयोगशाला और नमूना विश्लेषण) संशोधन विनियम, 2026 की राजपत्र अधिसूचना\n-18-09-2026\n-पीडीएफ [0.76 एमबी]\n-दिखा रहे हैं 1 को 10 में से 1362 प्रविष्टियाँ\n+दिखा रहे हैं 1 को 10 में से 1363 प्रविष्टियाँ\n इससे पहले\n@@ -96,3 +97,3 @@\n टिप्पणियों के लिए नोटिस\n-अंतिम बार अद्यतन किया गयाः 29/11/2026\n+अंतिम बार अद्यतन किया गयाः 30/11/2026\n एफ. एस. एस. ए. आई.-भारत के प्रत्येक नागरिक के लिए सुरक्षित और संपूर्ण भोजन सुनिश्चित करना\n@@ -124,3 +125,3 @@\n © 2026 FSSAI. All Rights Reserved.\n-Last Updated : 25 Nov 2026\n+Last Updated : 30 Nov 2026\n इस पृष्ठ का अनुवाद भाषिणी के ए. आई.-संचालित मॉडल का उपयोग करके किया गया है। स्रोत सामग्री अंग्रेजी में है। अनुवाद से संबंधित किसी भी प्रश्न के लिए, कृपया ceo-dibd@digitalindia.gov.in से संपर्क करें।\n@@ -136,2 +137,4 @@\n LINK: पुरालेख → -> https://www.fssai.gov.in/food-law/notifications-archive\n+LINK: पीडीएफ [0.53 एमबी] -> https://www.fssai.gov.in/docs/food-law/notice-comment/Draft%20notification%20dated%2002%20November.pdf\n+LINK: टिप्पणियाँ और सुझाव प्रस्तुत करने के लिए प्रारूप -> https://www.fssai.gov.in/docs/food-law/notice-comment/Format%20for%20comments_02112026.pdf\n LINK: पीडीएफ [0.77 एमबी] -> https://www.fssai.gov.in/docs/food-law/notice-comment/FSS(Labelling%20and%20Display)%20-%20Milk%20logo.pdf\n@@ -149,3 +152,2 @@\n LINK: टिप्पणियाँ और सुझाव प्रस्तुत करने के लिए प्रारूप -> https://www.fssai.gov.in/docs/food-law/notice-comment/Format%20for%20submitting%20comments%20and%20suggestions.pdf\n-LINK: पीडीएफ [0.76 एमबी] -> https://www.fssai.gov.in/docs/food-law/notice-comment/Notification%20dated%2014.09.2026_amendment.pdf\n LINK: ≤ घर वापस जाना -> https://www.fssai.gov.in/"
+    },
     {
       "id": 54,
       "source_id": 3,
