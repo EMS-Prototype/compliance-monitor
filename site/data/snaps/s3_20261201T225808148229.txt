@@ -20,6 +20,11 @@ Draft Notifications/ Guidelines
 Index to RBI Circulars
 Circulars Withdrawn
 NOTIFICATIONS
+Nov 30, 2026
+Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026 223 kb
+Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026 156 kb
+Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025) 126 kb
+Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 350 kb
 Nov 27, 2026
 Reserve Bank of India (Payment Banks - Know Your Customer) Amendment Directions, 2026 242 kb
 Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026 242 kb
@@ -45,8 +50,6 @@ Nov 05, 2026
 Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators 374 kb
 Nov 03, 2026
 Foreign Exchange Management (Export and Import of Goods and Services) (Second Amendment) Regulations, 2026 132 kb
-Oct 30, 2026
-Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1988 (2011) Taliban Sanctions List: Amendment of 05 Entries 255 kb
 2026
 2025
 2024
@@ -59,8 +62,8 @@ Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1988 (2011) Tal
 2017
 Archives
 Back to previous page
-Last Updated On: Nov 28, 2026
-MORE LINKS :
+Last Updated On: Dec 01, 2026
+MORE LINKS
 Bank Holidays
 Banking Glossary
 Citizen's Charter
@@ -77,7 +80,7 @@ Important Websites
 Opportunities@RBI
 RBI Clarifications
 RBI Kehta Hai
-RBI’s Vision and Values (652 KB)
+RBI’s Vision and Values (652 kb)
 Right to Information Act
 Tenders
 FOLLOW RBI
@@ -90,7 +93,7 @@ LinkedIn
 © Reserve Bank of India. All Rights Reserved.
 Sitemap | Disclaimer and Website Policies
 Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in
-Website last updated date: Nov 28, 2026
+Website last updated date: Dec 01, 2026
 Web Information Manager
 Accessibility Statement (133 KB) |Screen Reader and Accessibility Help
 Supports: Google Chrome 147+ | Firefox 150+ | Microsoft Edge Version 147+ | Safari 17+
@@ -199,6 +202,14 @@ LINK: Draft Notifications/ Guidelines -> https://www.rbi.org.in/Scripts/DraftNot
 LINK: Draft Directions (RE-wise) -> https://www.rbi.org.in/Scripts/BS_ViewREwiseDraftDirections.aspx
 LINK: Index to RBI Circulars -> https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx
 LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx
+LINK: Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13772&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT319FD2C87C4147E488DA7D8B56B8A007A9E.PDF
+LINK: Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13771&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT318467DF6D94835493AAE771B18E92295FB.PDF
+LINK: Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025) -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13770&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/317NT618B4E4FC2484F6EAC2C55C8885BA5C8.PDF
+LINK: Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13769&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/480MD2CA163844BCE48D289AAA0874E148BB3.PDF
 LINK: Reserve Bank of India (Payment Banks - Know Your Customer) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13768&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI3160034F4085AC24678A877596FB6913F30.PDF
 LINK: Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13767&Mode=0
@@ -237,8 +248,6 @@ LINK: Master Directions on Cyber Resilience and Digital Payment Security Control
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/475MDA65A2A40240B4510BB6301A33C9ECBFE.PDF
 LINK: Foreign Exchange Management (Export and Import of Goods and Services) (Second Amendment) Regulations, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13750&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/FEMA23RA03112026F5D7706996DD3493DAD9E0899C64D4793.PDF
-LINK: Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1988 (2011) Taliban Sanctions List: Amendment of 05 Entries -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13749&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT30314AC275308034E98A5E239A91CEAA5A7.PDF
 LINK: 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
 LINK: All Months -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
 LINK: January -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
@@ -762,7 +771,7 @@ LINK: Important Websites -> https://www.rbi.org.in/Scripts/OtherLinks.aspx
 LINK: Opportunities@RBI -> https://opportunities.rbi.org.in/scripts/index.aspx
 LINK: RBI Clarifications -> https://www.rbi.org.in/Scripts/rbi_clarification.aspx
 LINK: RBI Kehta Hai -> https://rbikehtahai.rbi.org.in/
-LINK: RBI’s Vision and Values (652 KB) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf
+LINK: RBI’s Vision and Values (652 kb) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf
 LINK: Right to Information Act -> https://www.rbi.org.in/Scripts/Righttoinfoact.aspx
 LINK: Tenders -> https://www.rbi.org.in/Scripts/BS_ViewTenders.aspx
 LINK: RSS -> https://www.rbi.org.in/Scripts/rss.aspx
