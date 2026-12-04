@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T04:08:37+00:00",
-  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/47032838148",
+  "generated_at": "2026-12-04T05:28:13+00:00",
+  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/47273937268",
   "summary": {
     "sources": 4,
     "ok": 4,
     "blocked": 0,
     "error": 0,
-    "pending_changes": 60
+    "pending_changes": 62
   },
   "sources": [
     {
@@ -17,10 +17,10 @@
       "url": "https://www.fssai.gov.in/notifications.php",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-03T04:08:27+00:00",
+      "last_checked_at": "2026-12-04T05:27:37+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-12-03T04:08:27+00:00",
+        "taken_at": "2026-12-04T05:27:37+00:00",
         "line_count": 178,
         "lines": [
           "मेन्यू",
@@ -64,9 +64,9 @@
           "2",
           "खाद्य सुरक्षा और मानक (लेबलिंग और प्रदर्शन) दूध के लोगो के ग्राफिक विनिर्देशों से संबंधित दूसरा संशोधन विनियम, 2026"
         ],
-        "screenshot": "snaps/s1_20261203T040827610871.jpg"
+        "screenshot": "snaps/s1_20261204T052737467702.jpg"
       },
-      "pending_changes": 28,
+      "pending_changes": 29,
       "handoffs": []
     },
     {
@@ -77,7 +77,7 @@
       "url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-03T04:08:34+00:00",
+      "last_checked_at": "2026-12-04T05:27:43+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-02T12:27:30+00:00",
@@ -137,11 +137,11 @@
       "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-03T04:08:36+00:00",
+      "last_checked_at": "2026-12-04T05:28:12+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-12-03T04:08:36+00:00",
-        "line_count": 788,
+        "taken_at": "2026-12-04T05:28:12+00:00",
+        "line_count": 790,
         "lines": [
           "Skip to main content",
           "Not Pressed",
@@ -165,6 +165,9 @@
           "Index to RBI Circulars",
           "Circulars Withdrawn",
           "NOTIFICATIONS",
+          "Dec 03, 2026",
+          "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 202 kb",
+          "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment 294 kb",
           "Nov 30, 2026",
           "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026 223 kb",
           "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026 156 kb",
@@ -179,14 +182,11 @@
           "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026 242 kb",
           "Reserve Bank of India (White Label ATM Operators) Directions, 2026 230 kb",
           "Reserve Bank of India (Cash Withdrawal Transactions through Automated Teller Machines and Point of Sale Terminals) Directions, 2026 310 kb",
-          "Reserve Bank of India (Digital Payments – Card-based transaction) Directions, 2026 433 kb",
-          "Section 42(1) of the Reserve Bank of India Act, 1934 - Change in Daily Minimum Cash Reserve Maintenance Requirement 223 kb",
-          "Nov 26, 2026",
-          "Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Amendment of 01 Entry 270 kb"
+          "Reserve Bank of India (Digital Payments – Card-based transaction) Directions, 2026 433 kb"
         ],
-        "screenshot": "snaps/s3_20261203T040836282256.jpg"
+        "screenshot": "snaps/s3_20261204T052812143795.jpg"
       },
-      "pending_changes": 30,
+      "pending_changes": 31,
       "handoffs": []
     },
     {
@@ -197,7 +197,7 @@
       "url": "https://en.wikipedia.org/wiki/Goods_and_services_tax_(India)",
       "selector": "#mw-content-text",
       "status": "ok",
-      "last_checked_at": "2026-12-03T04:08:37+00:00",
+      "last_checked_at": "2026-12-04T05:28:13+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-28T13:26:13+00:00",
@@ -251,6 +251,24 @@
     }
   ],
   "changes": [
+    {
+      "id": 62,
+      "source_id": 3,
+      "source_name": "RBI notifications",
+      "detected_at": "2026-12-04T05:28:12+00:00",
+      "summary": "8 line(s) added, 6 removed. Added: Dec 03, 2026 | Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 202 kb | Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment 294 kb Removed: Nov 03, 2026 | Foreign Exchange Management (Export and Import of Goods and Services) (Second Amendment) Regulations, 2026 132 kb | Last Updated On: Dec 02, 2026",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -22,2 +22,5 @@\n NOTIFICATIONS\n+Dec 03, 2026\n+Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 202 kb\n+Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment 294 kb\n Nov 30, 2026\n@@ -50,4 +53,2 @@\n Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators 374 kb\n-Nov 03, 2026\n-Foreign Exchange Management (Export and Import of Goods and Services) (Second Amendment) Regulations, 2026 132 kb\n 2026\n@@ -64,3 +65,2 @@\n Back to previous page\n-Last Updated On: Dec 02, 2026\n MORE LINKS :\n@@ -95,3 +95,3 @@\n Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in\n-Website last updated date: Dec 03, 2026\n+Website last updated date: Dec 04, 2026\n Web Information Manager\n@@ -204,2 +204,6 @@\n LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx\n+LINK: Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13774&Mode=0\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3219F5D939FF39D44DB8D424DEC4224904D.PDF\n+LINK: Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13773&Mode=0\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI320F5687EE410C14F3192976DA802643D45.PDF\n LINK: Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13772&Mode=0\n@@ -248,4 +252,2 @@\n LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/475MDA65A2A40240B4510BB6301A33C9ECBFE.PDF\n-LINK: Foreign Exchange Management (Export and Import of Goods and Services) (Second Amendment) Regulations, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13750&Mode=0\n-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/FEMA23RA03112026F5D7706996DD3493DAD9E0899C64D4793.PDF\n LINK: 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#"
+    },
+    {
+      "id": 61,
+      "source_id": 1,
+      "source_name": "FSSAI notifications",
+      "detected_at": "2026-12-04T05:27:37+00:00",
+      "summary": "37 line(s) added, 37 removed. Added: अंतिम बार अद्यतन किया गयाः 04/12/2026 | ज्ञान केंद्र | मिथक बस्टर Removed: अंतिम बार अद्यतन किया गयाः 03/12/2026 | Knowledge Hub | Myth Buster",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -97,31 +97,31 @@\n टिप्पणियों के लिए नोटिस\n-अंतिम बार अद्यतन किया गयाः 03/12/2026\n+अंतिम बार अद्यतन किया गयाः 04/12/2026\n एफ. एस. एस. ए. आई.-भारत के प्रत्येक नागरिक के लिए सुरक्षित और संपूर्ण भोजन सुनिश्चित करना\n-Knowledge Hub\n-Myth Buster\n-Annual Report\n-Creative Catalogue\n-Video Library\n-Books, Reports & Manuals\n-Resources\n-Research & Development\n-Jobs @ FSSAI (Careers)\n-Internship @ FSSAI\n-Tenders / EOI\n-Contact Us\n-1800112100 ( 09:00 AM To 06:00 PM)\n+ज्ञान केंद्र\n+मिथक बस्टर\n+वार्षिक रिपोर्ट\n+रचनात्मक सूचीपत्र\n+वीडियो लाइब्रेरी\n+किताबें, रिपोर्ट और नियमावली\n+संसाधन\n+अनुसंधान और विकास\n+नौकरियां @एफएसएसएआई (करियर)\n+इंटर्नशिप @एफएसएसएआई\n+निविदा/ई. ओ. आई\n+हमसे संपर्क करें\n+1800112100 (सुबह 9.00 बजे से शाम 6.00 बजे तक)\n helpdesk-foscos[at]fssai[dot]gov[dot]in\n-About Us\n+हमारे बारे में\n |\n-Contact Us\n+हमसे संपर्क करें\n |\n-Website Policies\n+वेबसाइट नीतियाँ\n |\n-Sitemap\n+साइटमैप\n |\n-Help\n+मदद करें\n |\n-Feedback\n-© 2026 FSSAI. All Rights Reserved.\n-Last Updated : 30 Nov 2026\n+फीडबैक\n+© 2026 एफएसएसएआई। सभी अधिकार सुरक्षित हैं।\n+अंतिम बार अद्यतन किया गयाः 30 नवंबर 2026\n इस पृष्ठ का अनुवाद भाषिणी के ए. आई.-संचालित मॉडल का उपयोग करके किया गया है। स्रोत सामग्री अंग्रेजी में है। अनुवाद से संबंधित किसी भी प्रश्न के लिए, कृपया ceo-dibd@digitalindia.gov.in से संपर्क करें।\n@@ -163,16 +163,16 @@\n LINK: -> https://www.linkedin.com/company/food-safety-and-standards-authority-of-india/\n-LINK: Myth Buster -> https://www.fssai.gov.in/myth-buster\n-LINK: Annual Report -> https://www.fssai.gov.in/knowledge-hub?tab=annual-report\n-LINK: Creative Catalogue -> https://www.fssai.gov.in/knowledge-hub/creative-catalogue\n-LINK: Video Library -> https://www.fssai.gov.in/knowledge-hub?tab=video-library\n-LINK: Books, Reports & Manuals -> https://www.fssai.gov.in/knowledge-hub?tab=books\n-LINK: Research & Development -> https://www.fssai.gov.in/research-and-development\n-LINK: Jobs @ FSSAI (Careers) -> https://www.fssai.gov.in/jobs-at-fssai\n-LINK: Internship @ FSSAI -> https://www.fssai.gov.in/internship-at-fssai\n-LINK: Tenders / EOI -> https://www.fssai.gov.in/tenders\n-LINK: About Us -> https://www.fssai.gov.in/about-us\n-LINK: Contact Us -> https://www.fssai.gov.in/contact-us\n-LINK: Website Policies -> https://www.fssai.gov.in/website-policies\n-LINK: Sitemap -> https://www.fssai.gov.in/sitemap\n-LINK: Help -> https://www.fssai.gov.in/help\n-LINK: Feedback -> https://www.fssai.gov.in/feedback\n+LINK: मिथक बस्टर -> https://www.fssai.gov.in/myth-buster\n+LINK: वार्षिक रिपोर्ट -> https://www.fssai.gov.in/knowledge-hub?tab=annual-report\n+LINK: रचनात्मक सूचीपत्र -> https://www.fssai.gov.in/knowledge-hub/creative-catalogue\n+LINK: वीडियो लाइब्रेरी -> https://www.fssai.gov.in/knowledge-hub?tab=video-library\n+LINK: किताबें, रिपोर्ट और नियमावली -> https://www.fssai.gov.in/knowledge-hub?tab=books\n+LINK: अनुसंधान और विकास -> https://www.fssai.gov.in/research-and-development\n+LINK: नौकरियां @एफएसएसएआई (करियर) -> https://www.fssai.gov.in/jobs-at-fssai\n+LINK: इंटर्नशिप @एफएसएसएआई -> https://www.fssai.gov.in/internship-at-fssai\n+LINK: निविदा/ई. ओ. आई -> https://www.fssai.gov.in/tenders\n+LINK: हमारे बारे में -> https://www.fssai.gov.in/about-us\n+LINK: हमसे संपर्क करें -> https://www.fssai.gov.in/contact-us\n+LINK: वेबसाइट नीतियाँ -> https://www.fssai.gov.in/website-policies\n+LINK: साइटमैप -> https://www.fssai.gov.in/sitemap\n+LINK: मदद करें -> https://www.fssai.gov.in/help\n+LINK: फीडबैक -> https://www.fssai.gov.in/feedback"
+    },
     {
       "id": 60,
       "source_id": 3,
