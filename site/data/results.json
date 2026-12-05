@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T05:28:13+00:00",
-  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/47273937268",
+  "generated_at": "2026-12-05T13:38:12+00:00",
+  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/47525957054",
   "summary": {
     "sources": 4,
     "ok": 4,
     "blocked": 0,
     "error": 0,
-    "pending_changes": 62
+    "pending_changes": 64
   },
   "sources": [
     {
@@ -17,10 +17,10 @@
       "url": "https://www.fssai.gov.in/notifications.php",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-04T05:27:37+00:00",
+      "last_checked_at": "2026-12-05T13:38:01+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-12-04T05:27:37+00:00",
+        "taken_at": "2026-12-05T13:38:01+00:00",
         "line_count": 178,
         "lines": [
           "मेन्यू",
@@ -64,9 +64,9 @@
           "2",
           "खाद्य सुरक्षा और मानक (लेबलिंग और प्रदर्शन) दूध के लोगो के ग्राफिक विनिर्देशों से संबंधित दूसरा संशोधन विनियम, 2026"
         ],
-        "screenshot": "snaps/s1_20261204T052737467702.jpg"
+        "screenshot": "snaps/s1_20261205T133801358863.jpg"
       },
-      "pending_changes": 29,
+      "pending_changes": 30,
       "handoffs": []
     },
     {
@@ -77,7 +77,7 @@
       "url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-04T05:27:43+00:00",
+      "last_checked_at": "2026-12-05T13:38:08+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-02T12:27:30+00:00",
@@ -137,11 +137,11 @@
       "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-04T05:28:12+00:00",
+      "last_checked_at": "2026-12-05T13:38:11+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-12-04T05:28:12+00:00",
-        "line_count": 790,
+        "taken_at": "2026-12-05T13:38:11+00:00",
+        "line_count": 803,
         "lines": [
           "Skip to main content",
           "Not Pressed",
@@ -165,6 +165,12 @@
           "Index to RBI Circulars",
           "Circulars Withdrawn",
           "NOTIFICATIONS",
+          "Dec 04, 2026",
+          "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 417 kb",
+          "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 245 kb",
+          "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate 224 kb",
+          "Standing Liquidity Facility for Primary Dealers 325 kb",
+          "Liquidity Adjustment Facility- Change in rates 373 kb",
           "Dec 03, 2026",
           "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 202 kb",
           "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment 294 kb",
@@ -176,17 +182,11 @@
           "Nov 27, 2026",
           "Reserve Bank of India (Payment Banks - Know Your Customer) Amendment Directions, 2026 242 kb",
           "Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026 242 kb",
-          "Reserve Bank of India (Regional Rural Banks - Know Your Customer) Second Amendment Directions, 2026 246 kb",
-          "Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026 246 kb",
-          "Reserve Bank of India (Small Finance Banks - Know Your Customer) Second Amendment Directions, 2026 246 kb",
-          "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026 242 kb",
-          "Reserve Bank of India (White Label ATM Operators) Directions, 2026 230 kb",
-          "Reserve Bank of India (Cash Withdrawal Transactions through Automated Teller Machines and Point of Sale Terminals) Directions, 2026 310 kb",
-          "Reserve Bank of India (Digital Payments – Card-based transaction) Directions, 2026 433 kb"
+          "Reserve Bank of India (Regional Rural Banks - Know Your Customer) Second Amendment Directions, 2026 246 kb"
         ],
-        "screenshot": "snaps/s3_20261204T052812143795.jpg"
+        "screenshot": "snaps/s3_20261205T133811350409.jpg"
       },
-      "pending_changes": 31,
+      "pending_changes": 32,
       "handoffs": []
     },
     {
@@ -197,7 +197,7 @@
       "url": "https://en.wikipedia.org/wiki/Goods_and_services_tax_(India)",
       "selector": "#mw-content-text",
       "status": "ok",
-      "last_checked_at": "2026-12-04T05:28:13+00:00",
+      "last_checked_at": "2026-12-05T13:38:12+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-28T13:26:13+00:00",
@@ -251,6 +251,24 @@
     }
   ],
   "changes": [
+    {
+      "id": 64,
+      "source_id": 3,
+      "source_name": "RBI notifications",
+      "detected_at": "2026-12-05T13:38:11+00:00",
+      "summary": "20 line(s) added, 7 removed. Added: Dec 04, 2026 | Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 417 kb | Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 245 kb Removed: Nov 05, 2026 | Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators 374 kb | MORE LINKS :",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -22,2 +22,8 @@\n NOTIFICATIONS\n+Dec 04, 2026\n+Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 417 kb\n+Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 245 kb\n+Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate 224 kb\n+Standing Liquidity Facility for Primary Dealers 325 kb\n+Liquidity Adjustment Facility- Change in rates 373 kb\n Dec 03, 2026\n@@ -51,4 +57,2 @@\n Reserve Bank of India (Domestic Money Transfer) Directions, 2026 189 kb\n-Nov 05, 2026\n-Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators 374 kb\n 2026\n@@ -65,3 +69,4 @@\n Back to previous page\n-MORE LINKS :\n+Last Updated On: Dec 05, 2026\n+MORE LINKS\n Bank Holidays\n@@ -82,3 +87,3 @@\n RBI Kehta Hai\n-RBI’s Vision and Values (652 KB)\n+RBI’s Vision and Values (652 kb)\n Right to Information Act\n@@ -204,2 +209,12 @@\n LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx\n+LINK: Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13779&Mode=0\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/481MD0412202608B5237576CB42A1B20F7B2EAD66F3F0.PDF\n+LINK: Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13778&Mode=0\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT325D84D5ADBC17A44FFB0615FF4731BD2DF.PDF\n+LINK: Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13777&Mode=0\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT324A4E0A99BE8F2472B8C90FF984DAF6B59.PDF\n+LINK: Standing Liquidity Facility for Primary Dealers -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13776&Mode=0\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT32366A794858143490B99E794EA3D85A239.PDF\n+LINK: Liquidity Adjustment Facility- Change in rates -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13775&Mode=0\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT322F91B07DBE0674CE7966FC8FB121BC8ED.PDF\n LINK: Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13774&Mode=0\n@@ -250,4 +265,2 @@\n LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/476MDDC5A297B05094F8096910FE97E1AD34D.PDF\n-LINK: Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13751&Mode=0\n-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/475MDA65A2A40240B4510BB6301A33C9ECBFE.PDF\n LINK: 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#\n@@ -775,3 +788,3 @@\n LINK: RBI Kehta Hai -> https://rbikehtahai.rbi.org.in/\n-LINK: RBI’s Vision and Values (652 KB) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf\n+LINK: RBI’s Vision and Values (652 kb) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf\n LINK: Right to Information Act -> https://www.rbi.org.in/Scripts/Righttoinfoact.aspx"
+    },
+    {
+      "id": 63,
+      "source_id": 1,
+      "source_name": "FSSAI notifications",
+      "detected_at": "2026-12-05T13:38:01+00:00",
+      "summary": "37 line(s) added, 37 removed. Added: अंतिम बार अद्यतन किया गयाः 05/12/2026 | Knowledge Hub | Myth Buster Removed: अंतिम बार अद्यतन किया गयाः 04/12/2026 | ज्ञान केंद्र | मिथक बस्टर",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -97,31 +97,31 @@\n टिप्पणियों के लिए नोटिस\n-अंतिम बार अद्यतन किया गयाः 04/12/2026\n+अंतिम बार अद्यतन किया गयाः 05/12/2026\n एफ. एस. एस. ए. आई.-भारत के प्रत्येक नागरिक के लिए सुरक्षित और संपूर्ण भोजन सुनिश्चित करना\n-ज्ञान केंद्र\n-मिथक बस्टर\n-वार्षिक रिपोर्ट\n-रचनात्मक सूचीपत्र\n-वीडियो लाइब्रेरी\n-किताबें, रिपोर्ट और नियमावली\n-संसाधन\n-अनुसंधान और विकास\n-नौकरियां @एफएसएसएआई (करियर)\n-इंटर्नशिप @एफएसएसएआई\n-निविदा/ई. ओ. आई\n-हमसे संपर्क करें\n-1800112100 (सुबह 9.00 बजे से शाम 6.00 बजे तक)\n+Knowledge Hub\n+Myth Buster\n+Annual Report\n+Creative Catalogue\n+Video Library\n+Books, Reports & Manuals\n+Resources\n+Research & Development\n+Jobs @ FSSAI (Careers)\n+Internship @ FSSAI\n+Tenders / EOI\n+Contact Us\n+1800112100 ( 09:00 AM To 06:00 PM)\n helpdesk-foscos[at]fssai[dot]gov[dot]in\n-हमारे बारे में\n+About Us\n |\n-हमसे संपर्क करें\n+Contact Us\n |\n-वेबसाइट नीतियाँ\n+Website Policies\n |\n-साइटमैप\n+Sitemap\n |\n-मदद करें\n+Help\n |\n-फीडबैक\n-© 2026 एफएसएसएआई। सभी अधिकार सुरक्षित हैं।\n-अंतिम बार अद्यतन किया गयाः 30 नवंबर 2026\n+Feedback\n+© 2026 FSSAI. All Rights Reserved.\n+Last Updated : 04 Dec 2026\n इस पृष्ठ का अनुवाद भाषिणी के ए. आई.-संचालित मॉडल का उपयोग करके किया गया है। स्रोत सामग्री अंग्रेजी में है। अनुवाद से संबंधित किसी भी प्रश्न के लिए, कृपया ceo-dibd@digitalindia.gov.in से संपर्क करें।\n@@ -163,16 +163,16 @@\n LINK: -> https://www.linkedin.com/company/food-safety-and-standards-authority-of-india/\n-LINK: मिथक बस्टर -> https://www.fssai.gov.in/myth-buster\n-LINK: वार्षिक रिपोर्ट -> https://www.fssai.gov.in/knowledge-hub?tab=annual-report\n-LINK: रचनात्मक सूचीपत्र -> https://www.fssai.gov.in/knowledge-hub/creative-catalogue\n-LINK: वीडियो लाइब्रेरी -> https://www.fssai.gov.in/knowledge-hub?tab=video-library\n-LINK: किताबें, रिपोर्ट और नियमावली -> https://www.fssai.gov.in/knowledge-hub?tab=books\n-LINK: अनुसंधान और विकास -> https://www.fssai.gov.in/research-and-development\n-LINK: नौकरियां @एफएसएसएआई (करियर) -> https://www.fssai.gov.in/jobs-at-fssai\n-LINK: इंटर्नशिप @एफएसएसएआई -> https://www.fssai.gov.in/internship-at-fssai\n-LINK: निविदा/ई. ओ. आई -> https://www.fssai.gov.in/tenders\n-LINK: हमारे बारे में -> https://www.fssai.gov.in/about-us\n-LINK: हमसे संपर्क करें -> https://www.fssai.gov.in/contact-us\n-LINK: वेबसाइट नीतियाँ -> https://www.fssai.gov.in/website-policies\n-LINK: साइटमैप -> https://www.fssai.gov.in/sitemap\n-LINK: मदद करें -> https://www.fssai.gov.in/help\n-LINK: फीडबैक -> https://www.fssai.gov.in/feedback\n+LINK: Myth Buster -> https://www.fssai.gov.in/myth-buster\n+LINK: Annual Report -> https://www.fssai.gov.in/knowledge-hub?tab=annual-report\n+LINK: Creative Catalogue -> https://www.fssai.gov.in/knowledge-hub/creative-catalogue\n+LINK: Video Library -> https://www.fssai.gov.in/knowledge-hub?tab=video-library\n+LINK: Books, Reports & Manuals -> https://www.fssai.gov.in/knowledge-hub?tab=books\n+LINK: Research & Development -> https://www.fssai.gov.in/research-and-development\n+LINK: Jobs @ FSSAI (Careers) -> https://www.fssai.gov.in/jobs-at-fssai\n+LINK: Internship @ FSSAI -> https://www.fssai.gov.in/internship-at-fssai\n+LINK: Tenders / EOI -> https://www.fssai.gov.in/tenders\n+LINK: About Us -> https://www.fssai.gov.in/about-us\n+LINK: Contact Us -> https://www.fssai.gov.in/contact-us\n+LINK: Website Policies -> https://www.fssai.gov.in/website-policies\n+LINK: Sitemap -> https://www.fssai.gov.in/sitemap\n+LINK: Help -> https://www.fssai.gov.in/help\n+LINK: Feedback -> https://www.fssai.gov.in/feedback"
+    },
     {
       "id": 62,
       "source_id": 3,
