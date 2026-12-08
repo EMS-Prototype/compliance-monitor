@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T15:58:03+00:00",
-  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/47860311071",
+  "generated_at": "2026-12-08T15:47:43+00:00",
+  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/48097709095",
   "summary": {
     "sources": 4,
     "ok": 4,
     "blocked": 0,
     "error": 0,
-    "pending_changes": 68
+    "pending_changes": 70
   },
   "sources": [
     {
@@ -17,10 +17,10 @@
       "url": "https://www.fssai.gov.in/notifications.php",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-07T15:57:51+00:00",
+      "last_checked_at": "2026-12-08T15:47:32+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-12-07T15:57:51+00:00",
+        "taken_at": "2026-12-08T15:47:32+00:00",
         "line_count": 178,
         "lines": [
           "मेन्यू",
@@ -64,9 +64,9 @@
           "2",
           "खाद्य सुरक्षा और मानक (लेबलिंग और प्रदर्शन) दूध के लोगो के ग्राफिक विनिर्देशों से संबंधित दूसरा संशोधन विनियम, 2026"
         ],
-        "screenshot": "snaps/s1_20261207T155751616067.jpg"
+        "screenshot": "snaps/s1_20261208T154732661656.jpg"
       },
-      "pending_changes": 32,
+      "pending_changes": 33,
       "handoffs": []
     },
     {
@@ -77,7 +77,7 @@
       "url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-07T15:57:57+00:00",
+      "last_checked_at": "2026-12-08T15:47:39+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-02T12:27:30+00:00",
@@ -137,10 +137,10 @@
       "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-07T15:58:02+00:00",
+      "last_checked_at": "2026-12-08T15:47:41+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-12-07T15:58:02+00:00",
+        "taken_at": "2026-12-08T15:47:41+00:00",
         "line_count": 803,
         "lines": [
           "Skip to main content",
@@ -165,6 +165,8 @@
           "Index to RBI Circulars",
           "Circulars Withdrawn",
           "NOTIFICATIONS",
+          "Dec 08, 2026",
+          "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 169 kb",
           "Dec 04, 2026",
           "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 417 kb",
           "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 245 kb",
@@ -178,15 +180,13 @@
           "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026 223 kb",
           "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026 156 kb",
           "Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025) 126 kb",
-          "Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 350 kb",
+          "Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 345 kb",
           "Nov 27, 2026",
-          "Reserve Bank of India (Payment Banks - Know Your Customer) Amendment Directions, 2026 242 kb",
-          "Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026 242 kb",
-          "Reserve Bank of India (Regional Rural Banks - Know Your Customer) Second Amendment Directions, 2026 246 kb"
+          "Reserve Bank of India (Payment Banks - Know Your Customer) Amendment Directions, 2026 242 kb"
         ],
-        "screenshot": "snaps/s3_20261207T155802366858.jpg"
+        "screenshot": "snaps/s3_20261208T154741766824.jpg"
       },
-      "pending_changes": 34,
+      "pending_changes": 35,
       "handoffs": []
     },
     {
@@ -197,7 +197,7 @@
       "url": "https://en.wikipedia.org/wiki/Goods_and_services_tax_(India)",
       "selector": "#mw-content-text",
       "status": "ok",
-      "last_checked_at": "2026-12-07T15:58:03+00:00",
+      "last_checked_at": "2026-12-08T15:47:43+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-28T13:26:13+00:00",
@@ -251,6 +251,24 @@
     }
   ],
   "changes": [
+    {
+      "id": 70,
+      "source_id": 3,
+      "source_name": "RBI notifications",
+      "detected_at": "2026-12-08T15:47:41+00:00",
+      "summary": "10 line(s) added, 10 removed. Added: Dec 08, 2026 | Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 169 kb | Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 345 kb Removed: Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 350 kb | Nov 11, 2026 | Reserve Bank of India (Domestic Money Transfer) Directions, 2026 189 kb",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -22,2 +22,4 @@\n NOTIFICATIONS\n+Dec 08, 2026\n+Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 169 kb\n Dec 04, 2026\n@@ -35,3 +37,3 @@\n Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025) 126 kb\n-Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 350 kb\n+Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 345 kb\n Nov 27, 2026\n@@ -55,4 +57,2 @@\n Reserve Bank of India (Commercial Banks - Securitisation Transactions) Amendment Directions, 2026 394 kb\n-Nov 11, 2026\n-Reserve Bank of India (Domestic Money Transfer) Directions, 2026 189 kb\n 2026\n@@ -69,4 +69,4 @@\n Back to previous page\n-Last Updated On: Dec 07, 2026\n-MORE LINKS :\n+Last Updated On: Dec 08, 2026\n+MORE LINKS\n Bank Holidays\n@@ -87,3 +87,3 @@\n RBI Kehta Hai\n-RBI’s Vision and Values (652 KB)\n+RBI’s Vision and Values (652 kb)\n Right to Information Act\n@@ -100,3 +100,3 @@\n Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in\n-Website last updated date: Dec 07, 2026\n+Website last updated date: Dec 08, 2026\n Web Information Manager\n@@ -209,2 +209,4 @@\n LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx\n+LINK: Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13780&Mode=0\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/FEMA39650812202634A163EDD7A049878618D09B497B08CD.PDF\n LINK: Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13779&Mode=0\n@@ -263,4 +265,2 @@\n LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3043637FDEB03CF4D13A0F337D17BF78F0B.PDF\n-LINK: Reserve Bank of India (Domestic Money Transfer) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13752&Mode=0\n-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/476MDDC5A297B05094F8096910FE97E1AD34D.PDF\n LINK: 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#\n@@ -788,3 +788,3 @@\n LINK: RBI Kehta Hai -> https://rbikehtahai.rbi.org.in/\n-LINK: RBI’s Vision and Values (652 KB) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf\n+LINK: RBI’s Vision and Values (652 kb) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf\n LINK: Right to Information Act -> https://www.rbi.org.in/Scripts/Righttoinfoact.aspx"
+    },
+    {
+      "id": 69,
+      "source_id": 1,
+      "source_name": "FSSAI notifications",
+      "detected_at": "2026-12-08T15:47:32+00:00",
+      "summary": "2 line(s) added, 2 removed. Added: अंतिम बार अद्यतन किया गयाः 08/12/2026 | Last Updated : 08 Dec 2026 Removed: अंतिम बार अद्यतन किया गयाः 07/12/2026 | Last Updated : 05 Dec 2026",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -97,3 +97,3 @@\n टिप्पणियों के लिए नोटिस\n-अंतिम बार अद्यतन किया गयाः 07/12/2026\n+अंतिम बार अद्यतन किया गयाः 08/12/2026\n एफ. एस. एस. ए. आई.-भारत के प्रत्येक नागरिक के लिए सुरक्षित और संपूर्ण भोजन सुनिश्चित करना\n@@ -125,3 +125,3 @@\n © 2026 FSSAI. All Rights Reserved.\n-Last Updated : 05 Dec 2026\n+Last Updated : 08 Dec 2026\n इस पृष्ठ का अनुवाद भाषिणी के ए. आई.-संचालित मॉडल का उपयोग करके किया गया है। स्रोत सामग्री अंग्रेजी में है। अनुवाद से संबंधित किसी भी प्रश्न के लिए, कृपया ceo-dibd@digitalindia.gov.in से संपर्क करें।"
+    },
     {
       "id": 68,
       "source_id": 3,
