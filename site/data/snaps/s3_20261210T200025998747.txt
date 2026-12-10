@@ -20,6 +20,12 @@ Draft Notifications/ Guidelines
 Index to RBI Circulars
 Circulars Withdrawn
 NOTIFICATIONS
+Dec 10, 2026
+Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026 390 kb
+Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026 274 kb
+Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026 342 kb
+Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026 649 kb
+Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district 385 kb
 Dec 08, 2026
 Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 169 kb
 Dec 04, 2026
@@ -50,11 +56,6 @@ Section 42(1) of the Reserve Bank of India Act, 1934 - Change in Daily Minimum C
 Nov 26, 2026
 Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Amendment of 01 Entry 270 kb
 Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Amendment of 81 entries 222 kb
-Nov 23, 2026
-Reserve Bank of India (All India Financial Institutions - Securitisation Transactions) Amendment Directions, 2026 416 kb
-Reserve Bank of India (Non-Banking Financial Companies - Securitisation Transactions) Amendment Directions, 2026 419 kb
-Reserve Bank of India (Small Finance Banks - Securitisation Transactions) Amendment Directions, 2026 408 kb
-Reserve Bank of India (Commercial Banks - Securitisation Transactions) Amendment Directions, 2026 394 kb
 2026
 2025
 2024
@@ -67,7 +68,7 @@ Reserve Bank of India (Commercial Banks - Securitisation Transactions) Amendment
 2017
 Archives
 Back to previous page
-Last Updated On: Dec 08, 2026
+Last Updated On: Dec 10, 2026
 MORE LINKS
 Bank Holidays
 Banking Glossary
@@ -98,7 +99,7 @@ LinkedIn
 © Reserve Bank of India. All Rights Reserved.
 Sitemap | Disclaimer and Website Policies
 Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in
-Website last updated date: Dec 08, 2026
+Website last updated date: Dec 10, 2026
 Web Information Manager
 Accessibility Statement (133 KB) |Screen Reader and Accessibility Help
 Supports: Google Chrome 147+ | Firefox 150+ | Microsoft Edge Version 147+ | Safari 17+
@@ -207,6 +208,15 @@ LINK: Draft Notifications/ Guidelines -> https://www.rbi.org.in/Scripts/DraftNot
 LINK: Draft Directions (RE-wise) -> https://www.rbi.org.in/Scripts/BS_ViewREwiseDraftDirections.aspx
 LINK: Index to RBI Circulars -> https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx
 LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx
+LINK: Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13785&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT33054781AB2DA364A8198E16206650AB4B6.PDF
+LINK: Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13784&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT329E1015F4D342F43D09C7E4F795F90AFDC.PDF
+LINK: Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13783&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT328BCA4858C4147498DB4EB9DDBEADC61EE.PDF
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3279A4EF3511E8347C38CEDAB3E2650DB1A.PDF
+LINK: Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13781&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI326F7421856E9ED4B54BE64EC3EF035F535.PDF
 LINK: Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13780&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/FEMA39650812202634A163EDD7A049878618D09B497B08CD.PDF
 LINK: Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13779&Mode=0
@@ -255,14 +265,6 @@ LINK: Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 198
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOT309904E5207ECC44B5E833622063BA14EB2.PDF
 LINK: Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Amendment of 81 entries -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13757&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOT308C7580D31685C4B3689358B1095DA928F.PDF
-LINK: Reserve Bank of India (All India Financial Institutions - Securitisation Transactions) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13756&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT307C0BF88BB07734852972E54F8B576AAC7.PDF
-LINK: Reserve Bank of India (Non-Banking Financial Companies - Securitisation Transactions) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13755&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3067514ABFAA5774374811512162FA39EB4.PDF
-LINK: Reserve Bank of India (Small Finance Banks - Securitisation Transactions) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13754&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT30511C215AE336743B58993F87C02ECC002.PDF
-LINK: Reserve Bank of India (Commercial Banks - Securitisation Transactions) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13753&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3043637FDEB03CF4D13A0F337D17BF78F0B.PDF
 LINK: 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
 LINK: All Months -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
 LINK: January -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
