@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T20:00:27+00:00",
-  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/48634636851",
+  "generated_at": "2026-12-11T21:13:32+00:00",
+  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/48876815222",
   "summary": {
     "sources": 4,
     "ok": 4,
     "blocked": 0,
     "error": 0,
-    "pending_changes": 74
+    "pending_changes": 76
   },
   "sources": [
     {
@@ -17,10 +17,10 @@
       "url": "https://www.fssai.gov.in/notifications.php",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-10T20:00:16+00:00",
+      "last_checked_at": "2026-12-11T21:13:21+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-12-10T20:00:16+00:00",
+        "taken_at": "2026-12-11T21:13:21+00:00",
         "line_count": 178,
         "lines": [
           "मेन्यू",
@@ -64,9 +64,9 @@
           "2",
           "खाद्य सुरक्षा और मानक (लेबलिंग और प्रदर्शन) दूध के लोगो के ग्राफिक विनिर्देशों से संबंधित दूसरा संशोधन विनियम, 2026"
         ],
-        "screenshot": "snaps/s1_20261210T200016117182.jpg"
+        "screenshot": "snaps/s1_20261211T211321563518.jpg"
       },
-      "pending_changes": 35,
+      "pending_changes": 36,
       "handoffs": []
     },
     {
@@ -77,7 +77,7 @@
       "url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-10T20:00:22+00:00",
+      "last_checked_at": "2026-12-11T21:13:27+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-02T12:27:30+00:00",
@@ -137,11 +137,11 @@
       "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-10T20:00:26+00:00",
+      "last_checked_at": "2026-12-11T21:13:30+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-12-10T20:00:26+00:00",
-        "line_count": 805,
+        "taken_at": "2026-12-11T21:13:30+00:00",
+        "line_count": 806,
         "lines": [
           "Skip to main content",
           "Not Pressed",
@@ -184,9 +184,9 @@
           "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment 294 kb",
           "Nov 30, 2026"
         ],
-        "screenshot": "snaps/s3_20261210T200025998747.jpg"
+        "screenshot": "snaps/s3_20261211T211330882218.jpg"
       },
-      "pending_changes": 37,
+      "pending_changes": 38,
       "handoffs": []
     },
     {
@@ -197,7 +197,7 @@
       "url": "https://en.wikipedia.org/wiki/Goods_and_services_tax_(India)",
       "selector": "#mw-content-text",
       "status": "ok",
-      "last_checked_at": "2026-12-10T20:00:27+00:00",
+      "last_checked_at": "2026-12-11T21:13:32+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-28T13:26:13+00:00",
@@ -251,6 +251,24 @@
     }
   ],
   "changes": [
+    {
+      "id": 76,
+      "source_id": 3,
+      "source_name": "RBI notifications",
+      "detected_at": "2026-12-11T21:13:30+00:00",
+      "summary": "5 line(s) added, 4 removed. Added: Last Updated On: Dec 11, 2026 | RBI’s Vision and Values (652 KB) | Website last updated date: Dec 11, 2026 Removed: Last Updated On: Dec 10, 2026 | RBI’s Vision and Values (652 kb) | Website last updated date: Dec 10, 2026",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -70,3 +70,3 @@\n Back to previous page\n-Last Updated On: Dec 10, 2026\n+Last Updated On: Dec 11, 2026\n MORE LINKS\n@@ -88,3 +88,3 @@\n RBI Kehta Hai\n-RBI’s Vision and Values (652 kb)\n+RBI’s Vision and Values (652 KB)\n Right to Information Act\n@@ -101,3 +101,3 @@\n Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in\n-Website last updated date: Dec 10, 2026\n+Website last updated date: Dec 11, 2026\n Web Information Manager\n@@ -216,2 +216,3 @@\n LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT328BCA4858C4147498DB4EB9DDBEADC61EE.PDF\n+LINK: Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13782&Mode=0\n LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3279A4EF3511E8347C38CEDAB3E2650DB1A.PDF\n@@ -790,3 +791,3 @@\n LINK: RBI Kehta Hai -> https://rbikehtahai.rbi.org.in/\n-LINK: RBI’s Vision and Values (652 kb) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf\n+LINK: RBI’s Vision and Values (652 KB) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf\n LINK: Right to Information Act -> https://www.rbi.org.in/Scripts/Righttoinfoact.aspx"
+    },
+    {
+      "id": 75,
+      "source_id": 1,
+      "source_name": "FSSAI notifications",
+      "detected_at": "2026-12-11T21:13:21+00:00",
+      "summary": "4 line(s) added, 4 removed. Added: अंतिम बार अद्यतन किया गयाः 11/12/2026 | वीडियो पुस्तकालय | अंतिम बार अद्यतन किया गयाः 11 दिसंबर 2026 Removed: अंतिम बार अद्यतन किया गयाः 10/12/2026 | वीडियो लाइब्रेरी | अंतिम बार अद्यतन किया गयाः 10 दिसंबर 2026",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -97,3 +97,3 @@\n टिप्पणियों के लिए नोटिस\n-अंतिम बार अद्यतन किया गयाः 10/12/2026\n+अंतिम बार अद्यतन किया गयाः 11/12/2026\n एफ. एस. एस. ए. आई.-भारत के प्रत्येक नागरिक के लिए सुरक्षित और संपूर्ण भोजन सुनिश्चित करना\n@@ -103,3 +103,3 @@\n रचनात्मक सूचीपत्र\n-वीडियो लाइब्रेरी\n+वीडियो पुस्तकालय\n किताबें, रिपोर्ट और नियमावली\n@@ -125,3 +125,3 @@\n © 2026 एफएसएसएआई। सभी अधिकार सुरक्षित हैं।\n-अंतिम बार अद्यतन किया गयाः 10 दिसंबर 2026\n+अंतिम बार अद्यतन किया गयाः 11 दिसंबर 2026\n इस पृष्ठ का अनुवाद भाषिणी के ए. आई.-संचालित मॉडल का उपयोग करके किया गया है। स्रोत सामग्री अंग्रेजी में है। अनुवाद से संबंधित किसी भी प्रश्न के लिए, कृपया ceo-dibd@digitalindia.gov.in से संपर्क करें।\n@@ -166,3 +166,3 @@\n LINK: रचनात्मक सूचीपत्र -> https://www.fssai.gov.in/knowledge-hub/creative-catalogue\n-LINK: वीडियो लाइब्रेरी -> https://www.fssai.gov.in/knowledge-hub?tab=video-library\n+LINK: वीडियो पुस्तकालय -> https://www.fssai.gov.in/knowledge-hub?tab=video-library\n LINK: किताबें, रिपोर्ट और नियमावली -> https://www.fssai.gov.in/knowledge-hub?tab=books"
+    },
     {
       "id": 74,
       "source_id": 3,
