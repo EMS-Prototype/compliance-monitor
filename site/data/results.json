@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T21:13:32+00:00",
-  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/48876815222",
+  "generated_at": "2026-12-12T19:57:43+00:00",
+  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/49019216457",
   "summary": {
     "sources": 4,
     "ok": 4,
     "blocked": 0,
     "error": 0,
-    "pending_changes": 76
+    "pending_changes": 78
   },
   "sources": [
     {
@@ -17,10 +17,10 @@
       "url": "https://www.fssai.gov.in/notifications.php",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-11T21:13:21+00:00",
+      "last_checked_at": "2026-12-12T19:57:32+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-12-11T21:13:21+00:00",
+        "taken_at": "2026-12-12T19:57:32+00:00",
         "line_count": 178,
         "lines": [
           "मेन्यू",
@@ -64,9 +64,9 @@
           "2",
           "खाद्य सुरक्षा और मानक (लेबलिंग और प्रदर्शन) दूध के लोगो के ग्राफिक विनिर्देशों से संबंधित दूसरा संशोधन विनियम, 2026"
         ],
-        "screenshot": "snaps/s1_20261211T211321563518.jpg"
+        "screenshot": "snaps/s1_20261212T195732601457.jpg"
       },
-      "pending_changes": 36,
+      "pending_changes": 37,
       "handoffs": []
     },
     {
@@ -77,7 +77,7 @@
       "url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-11T21:13:27+00:00",
+      "last_checked_at": "2026-12-12T19:57:39+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-02T12:27:30+00:00",
@@ -137,10 +137,10 @@
       "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-11T21:13:30+00:00",
+      "last_checked_at": "2026-12-12T19:57:42+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-12-11T21:13:30+00:00",
+        "taken_at": "2026-12-12T19:57:42+00:00",
         "line_count": 806,
         "lines": [
           "Skip to main content",
@@ -184,9 +184,9 @@
           "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment 294 kb",
           "Nov 30, 2026"
         ],
-        "screenshot": "snaps/s3_20261211T211330882218.jpg"
+        "screenshot": "snaps/s3_20261212T195742692193.jpg"
       },
-      "pending_changes": 38,
+      "pending_changes": 39,
       "handoffs": []
     },
     {
@@ -197,7 +197,7 @@
       "url": "https://en.wikipedia.org/wiki/Goods_and_services_tax_(India)",
       "selector": "#mw-content-text",
       "status": "ok",
-      "last_checked_at": "2026-12-11T21:13:32+00:00",
+      "last_checked_at": "2026-12-12T19:57:43+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-28T13:26:13+00:00",
@@ -251,6 +251,24 @@
     }
   ],
   "changes": [
+    {
+      "id": 78,
+      "source_id": 3,
+      "source_name": "RBI notifications",
+      "detected_at": "2026-12-12T19:57:42+00:00",
+      "summary": "1 line(s) added, 1 removed. Added: Website last updated date: Dec 12, 2026 Removed: Website last updated date: Dec 11, 2026",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -101,3 +101,3 @@\n Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in\n-Website last updated date: Dec 11, 2026\n+Website last updated date: Dec 12, 2026\n Web Information Manager"
+    },
+    {
+      "id": 77,
+      "source_id": 1,
+      "source_name": "FSSAI notifications",
+      "detected_at": "2026-12-12T19:57:32+00:00",
+      "summary": "1 line(s) added, 1 removed. Added: अंतिम बार अद्यतन किया गयाः 12/12/2026 Removed: अंतिम बार अद्यतन किया गयाः 11/12/2026",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -97,3 +97,3 @@\n टिप्पणियों के लिए नोटिस\n-अंतिम बार अद्यतन किया गयाः 11/12/2026\n+अंतिम बार अद्यतन किया गयाः 12/12/2026\n एफ. एस. एस. ए. आई.-भारत के प्रत्येक नागरिक के लिए सुरक्षित और संपूर्ण भोजन सुनिश्चित करना"
+    },
     {
       "id": 76,
       "source_id": 3,

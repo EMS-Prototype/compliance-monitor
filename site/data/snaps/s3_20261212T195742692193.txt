@@ -68,7 +68,7 @@ Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL
 2017
 Archives
 Back to previous page
-Last Updated On: Dec 10, 2026
+Last Updated On: Dec 11, 2026
 MORE LINKS
 Bank Holidays
 Banking Glossary
@@ -86,7 +86,7 @@ Important Websites
 Opportunities@RBI
 RBI Clarifications
 RBI Kehta Hai
-RBI’s Vision and Values (652 kb)
+RBI’s Vision and Values (652 KB)
 Right to Information Act
 Tenders
 FOLLOW RBI
@@ -99,7 +99,7 @@ LinkedIn
 © Reserve Bank of India. All Rights Reserved.
 Sitemap | Disclaimer and Website Policies
 Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in
-Website last updated date: Dec 10, 2026
+Website last updated date: Dec 12, 2026
 Web Information Manager
 Accessibility Statement (133 KB) |Screen Reader and Accessibility Help
 Supports: Google Chrome 147+ | Firefox 150+ | Microsoft Edge Version 147+ | Safari 17+
@@ -214,6 +214,7 @@ LINK: Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) –
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT329E1015F4D342F43D09C7E4F795F90AFDC.PDF
 LINK: Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13783&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT328BCA4858C4147498DB4EB9DDBEADC61EE.PDF
+LINK: Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13782&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3279A4EF3511E8347C38CEDAB3E2650DB1A.PDF
 LINK: Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13781&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI326F7421856E9ED4B54BE64EC3EF035F535.PDF
@@ -788,7 +789,7 @@ LINK: Important Websites -> https://www.rbi.org.in/Scripts/OtherLinks.aspx
 LINK: Opportunities@RBI -> https://opportunities.rbi.org.in/scripts/index.aspx
 LINK: RBI Clarifications -> https://www.rbi.org.in/Scripts/rbi_clarification.aspx
 LINK: RBI Kehta Hai -> https://rbikehtahai.rbi.org.in/
-LINK: RBI’s Vision and Values (652 kb) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf
+LINK: RBI’s Vision and Values (652 KB) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf
 LINK: Right to Information Act -> https://www.rbi.org.in/Scripts/Righttoinfoact.aspx
 LINK: Tenders -> https://www.rbi.org.in/Scripts/BS_ViewTenders.aspx
 LINK: RSS -> https://www.rbi.org.in/Scripts/rss.aspx
