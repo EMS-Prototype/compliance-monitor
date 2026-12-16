@@ -20,6 +20,15 @@ Draft Notifications/ Guidelines
 Index to RBI Circulars
 Circulars Withdrawn
 NOTIFICATIONS
+Dec 15, 2026
+Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 223 kb
+Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 224 kb
+Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026 246 kb
+Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 246 kb
+Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026 239 kb
+Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 265 kb
+Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 253 kb
+Swap Facility for FCNR (B) Deposits 306 kb
 Dec 10, 2026
 Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026 390 kb
 Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026 274 kb
@@ -53,9 +62,6 @@ Reserve Bank of India (White Label ATM Operators) Directions, 2026 230 kb
 Reserve Bank of India (Cash Withdrawal Transactions through Automated Teller Machines and Point of Sale Terminals) Directions, 2026 310 kb
 Reserve Bank of India (Digital Payments – Card-based transaction) Directions, 2026 433 kb
 Section 42(1) of the Reserve Bank of India Act, 1934 - Change in Daily Minimum Cash Reserve Maintenance Requirement 223 kb
-Nov 26, 2026
-Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Amendment of 01 Entry 270 kb
-Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Amendment of 81 entries 222 kb
 2026
 2025
 2024
@@ -68,8 +74,8 @@ Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL
 2017
 Archives
 Back to previous page
-Last Updated On: Dec 11, 2026
-MORE LINKS :
+Last Updated On: Dec 16, 2026
+MORE LINKS
 Bank Holidays
 Banking Glossary
 Citizen's Charter
@@ -86,7 +92,7 @@ Important Websites
 Opportunities@RBI
 RBI Clarifications
 RBI Kehta Hai
-RBI’s Vision and Values (652 KB)
+RBI’s Vision and Values (652 kb)
 Right to Information Act
 Tenders
 FOLLOW RBI
@@ -99,7 +105,7 @@ LinkedIn
 © Reserve Bank of India. All Rights Reserved.
 Sitemap | Disclaimer and Website Policies
 Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in
-Website last updated date: Dec 14, 2026
+Website last updated date: Dec 16, 2026
 Web Information Manager
 Accessibility Statement (133 KB) |Screen Reader and Accessibility Help
 Supports: Google Chrome 147+ | Firefox 150+ | Microsoft Edge Version 147+ | Safari 17+
@@ -208,6 +214,22 @@ LINK: Draft Notifications/ Guidelines -> https://www.rbi.org.in/Scripts/DraftNot
 LINK: Draft Directions (RE-wise) -> https://www.rbi.org.in/Scripts/BS_ViewREwiseDraftDirections.aspx
 LINK: Index to RBI Circulars -> https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx
 LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx
+LINK: Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13793&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT338F7BC73C2361541FDB87391436C79FEDA.PDF
+LINK: Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13792&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT337CB3F91778C024521A132CBED8E7A321D.PDF
+LINK: Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13791&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT336CAB98C5273A24B73B4F00F006B48D178.PDF
+LINK: Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13790&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT335792B32A0EABB44EEB2586D3A84F1C3D2.PDF
+LINK: Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13789&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT334F9D3BC511F3240C0B71D0F6414487C88.PDF
+LINK: Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13788&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT333C34BBF359D6D48B1B01A0522F67109A2.PDF
+LINK: Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13787&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT332F003D4B21F114CF0BC27BB7662F7B173.PDF
+LINK: Swap Facility for FCNR (B) Deposits -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13786&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3313723A4DBBEFB4284991E7973FA57269F.PDF
 LINK: Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13785&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT33054781AB2DA364A8198E16206650AB4B6.PDF
 LINK: Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13784&Mode=0
@@ -262,10 +284,6 @@ LINK: Reserve Bank of India (Digital Payments – Card-based transaction) Direct
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/477MD27112026EF6EF971FB54489288F4B731B409D9CE.PDF
 LINK: Section 42(1) of the Reserve Bank of India Act, 1934 - Change in Daily Minimum Cash Reserve Maintenance Requirement -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13759&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/310NTFF0FFDF6AF554020849CBE9D36E4E36E.PDF
-LINK: Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Amendment of 01 Entry -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13758&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOT309904E5207ECC44B5E833622063BA14EB2.PDF
-LINK: Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1267/ 1989 ISIL (Da'esh) & Al-Qaida Sanctions List: Amendment of 81 entries -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13757&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOT308C7580D31685C4B3689358B1095DA928F.PDF
 LINK: 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
 LINK: All Months -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
 LINK: January -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
@@ -789,7 +807,7 @@ LINK: Important Websites -> https://www.rbi.org.in/Scripts/OtherLinks.aspx
 LINK: Opportunities@RBI -> https://opportunities.rbi.org.in/scripts/index.aspx
 LINK: RBI Clarifications -> https://www.rbi.org.in/Scripts/rbi_clarification.aspx
 LINK: RBI Kehta Hai -> https://rbikehtahai.rbi.org.in/
-LINK: RBI’s Vision and Values (652 KB) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf
+LINK: RBI’s Vision and Values (652 kb) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf
 LINK: Right to Information Act -> https://www.rbi.org.in/Scripts/Righttoinfoact.aspx
 LINK: Tenders -> https://www.rbi.org.in/Scripts/BS_ViewTenders.aspx
 LINK: RSS -> https://www.rbi.org.in/Scripts/rss.aspx

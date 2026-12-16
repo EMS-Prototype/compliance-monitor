@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T00:38:14+00:00",
-  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/49685108334",
+  "generated_at": "2026-12-16T15:33:33+00:00",
+  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/49834047623",
   "summary": {
     "sources": 4,
     "ok": 4,
     "blocked": 0,
     "error": 0,
-    "pending_changes": 84
+    "pending_changes": 85
   },
   "sources": [
     {
@@ -17,7 +17,7 @@
       "url": "https://www.fssai.gov.in/notifications.php",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-16T00:38:04+00:00",
+      "last_checked_at": "2026-12-16T15:33:20+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-12-16T00:38:04+00:00",
@@ -77,7 +77,7 @@
       "url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-16T00:38:10+00:00",
+      "last_checked_at": "2026-12-16T15:33:27+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-02T12:27:30+00:00",
@@ -137,11 +137,11 @@
       "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-16T00:38:13+00:00",
+      "last_checked_at": "2026-12-16T15:33:32+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-12-16T00:38:13+00:00",
-        "line_count": 817,
+        "taken_at": "2026-12-16T15:33:32+00:00",
+        "line_count": 824,
         "lines": [
           "Skip to main content",
           "Not Pressed",
@@ -166,13 +166,13 @@
           "Circulars Withdrawn",
           "NOTIFICATIONS",
           "Dec 15, 2026",
-          "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 216 kb",
-          "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 216 kb",
-          "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026 241 kb",
-          "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 236 kb",
-          "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026 234 kb",
-          "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 256 kb",
-          "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 252 kb",
+          "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 223 kb",
+          "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 224 kb",
+          "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026 246 kb",
+          "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 246 kb",
+          "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026 239 kb",
+          "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 265 kb",
+          "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 253 kb",
           "Swap Facility for FCNR (B) Deposits 306 kb",
           "Dec 10, 2026",
           "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026 390 kb",
@@ -184,9 +184,9 @@
           "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 169 kb",
           "Dec 04, 2026"
         ],
-        "screenshot": "snaps/s3_20261216T003813207375.jpg"
+        "screenshot": "snaps/s3_20261216T153332045875.jpg"
       },
-      "pending_changes": 42,
+      "pending_changes": 43,
       "handoffs": []
     },
     {
@@ -197,7 +197,7 @@
       "url": "https://en.wikipedia.org/wiki/Goods_and_services_tax_(India)",
       "selector": "#mw-content-text",
       "status": "ok",
-      "last_checked_at": "2026-12-16T00:38:14+00:00",
+      "last_checked_at": "2026-12-16T15:33:33+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-28T13:26:13+00:00",
@@ -251,6 +251,15 @@
     }
   ],
   "changes": [
+    {
+      "id": 85,
+      "source_id": 3,
+      "source_name": "RBI notifications",
+      "detected_at": "2026-12-16T15:33:32+00:00",
+      "summary": "19 line(s) added, 12 removed. Added: Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 223 kb | Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 224 kb | Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026 246 kb Removed: Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 216 kb | Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 216 kb | Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026 241 kb",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -23,9 +23,9 @@\n Dec 15, 2026\n-Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 216 kb\n-Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 216 kb\n-Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026 241 kb\n-Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 236 kb\n-Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026 234 kb\n-Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 256 kb\n-Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 252 kb\n+Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 223 kb\n+Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 224 kb\n+Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026 246 kb\n+Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 246 kb\n+Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026 239 kb\n+Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 265 kb\n+Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 253 kb\n Swap Facility for FCNR (B) Deposits 306 kb\n@@ -76,4 +76,4 @@\n Back to previous page\n-Last Updated On: Dec 15, 2026\n-MORE LINKS :\n+Last Updated On: Dec 16, 2026\n+MORE LINKS\n Bank Holidays\n@@ -94,3 +94,3 @@\n RBI Kehta Hai\n-RBI’s Vision and Values (652 KB)\n+RBI’s Vision and Values (652 kb)\n Right to Information Act\n@@ -107,3 +107,3 @@\n Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in\n-Website last updated date: Dec 15, 2026\n+Website last updated date: Dec 16, 2026\n Web Information Manager\n@@ -216,8 +216,15 @@\n LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx\n+LINK: Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13793&Mode=0\n LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT338F7BC73C2361541FDB87391436C79FEDA.PDF\n+LINK: Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13792&Mode=0\n LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT337CB3F91778C024521A132CBED8E7A321D.PDF\n+LINK: Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13791&Mode=0\n LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT336CAB98C5273A24B73B4F00F006B48D178.PDF\n+LINK: Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13790&Mode=0\n LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT335792B32A0EABB44EEB2586D3A84F1C3D2.PDF\n+LINK: Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13789&Mode=0\n LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT334F9D3BC511F3240C0B71D0F6414487C88.PDF\n+LINK: Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13788&Mode=0\n LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT333C34BBF359D6D48B1B01A0522F67109A2.PDF\n+LINK: Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13787&Mode=0\n LINK: -> https://rbidocs."
+    },
     {
       "id": 84,
       "source_id": 3,
