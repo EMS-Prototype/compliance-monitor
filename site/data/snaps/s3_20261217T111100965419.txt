@@ -21,13 +21,13 @@ Index to RBI Circulars
 Circulars Withdrawn
 NOTIFICATIONS
 Dec 15, 2026
-Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 216 kb
-Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 216 kb
-Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026 241 kb
-Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 236 kb
-Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026 234 kb
-Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 256 kb
-Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 252 kb
+Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 223 kb
+Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 224 kb
+Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026 246 kb
+Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 246 kb
+Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026 239 kb
+Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 265 kb
+Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 253 kb
 Swap Facility for FCNR (B) Deposits 306 kb
 Dec 10, 2026
 Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026 390 kb
@@ -74,7 +74,7 @@ Section 42(1) of the Reserve Bank of India Act, 1934 - Change in Daily Minimum C
 2017
 Archives
 Back to previous page
-Last Updated On: Dec 15, 2026
+Last Updated On: Dec 16, 2026
 MORE LINKS :
 Bank Holidays
 Banking Glossary
@@ -105,7 +105,7 @@ LinkedIn
 © Reserve Bank of India. All Rights Reserved.
 Sitemap | Disclaimer and Website Policies
 Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in
-Website last updated date: Dec 15, 2026
+Website last updated date: Dec 17, 2026
 Web Information Manager
 Accessibility Statement (133 KB) |Screen Reader and Accessibility Help
 Supports: Google Chrome 147+ | Firefox 150+ | Microsoft Edge Version 147+ | Safari 17+
@@ -214,12 +214,19 @@ LINK: Draft Notifications/ Guidelines -> https://www.rbi.org.in/Scripts/DraftNot
 LINK: Draft Directions (RE-wise) -> https://www.rbi.org.in/Scripts/BS_ViewREwiseDraftDirections.aspx
 LINK: Index to RBI Circulars -> https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx
 LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx
+LINK: Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13793&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT338F7BC73C2361541FDB87391436C79FEDA.PDF
+LINK: Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13792&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT337CB3F91778C024521A132CBED8E7A321D.PDF
+LINK: Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13791&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT336CAB98C5273A24B73B4F00F006B48D178.PDF
+LINK: Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13790&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT335792B32A0EABB44EEB2586D3A84F1C3D2.PDF
+LINK: Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13789&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT334F9D3BC511F3240C0B71D0F6414487C88.PDF
+LINK: Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13788&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT333C34BBF359D6D48B1B01A0522F67109A2.PDF
+LINK: Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13787&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT332F003D4B21F114CF0BC27BB7662F7B173.PDF
 LINK: Swap Facility for FCNR (B) Deposits -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13786&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3313723A4DBBEFB4284991E7973FA57269F.PDF
