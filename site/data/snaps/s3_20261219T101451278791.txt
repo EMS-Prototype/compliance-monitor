@@ -105,7 +105,7 @@ LinkedIn
 © Reserve Bank of India. All Rights Reserved.
 Sitemap | Disclaimer and Website Policies
 Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in
-Website last updated date: Dec 17, 2026
+Website last updated date: Dec 19, 2026
 Web Information Manager
 Accessibility Statement (133 KB) |Screen Reader and Accessibility Help
 Supports: Google Chrome 147+ | Firefox 150+ | Microsoft Edge Version 147+ | Safari 17+
@@ -119,8 +119,8 @@ LINK: -> javascript:__doPostBack('UsrFontCntr$LinkBtnUndoAccessibilty','')
 LINK: -> javascript:__doPostBack('UsrFontCntr$LinkBtnGreyScale','')
 LINK: -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
 LINK: हिंदी -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
-LINK: -> https://www.rbi.org.in/home.aspx
-LINK: Home -> https://rbi.org.in/home.aspx
+LINK: -> https://www.rbi.org.in/
+LINK: Home -> https://www.rbi.org.in/
 LINK: About Us ▼ -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
 LINK: About Us -> https://www.rbi.org.in/scripts/AboutUsDisplay.aspx
 LINK: Organisation & Functions ▶ -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
@@ -205,7 +205,7 @@ LINK: Data Definition -> https://www.rbi.org.in/scripts/DataDefinition.aspx
 LINK: Validation rules/ Taxonomy -> https://www.rbi.org.in/scripts/ValidationRules.aspx
 LINK: List of RBI Reporting Portals -> https://www.rbi.org.in/scripts/ReportingPlaform.aspx
 LINK: FAQs of RBI Reporting Portals -> https://www.rbi.org.in/scripts/ReportingFAQ.aspx
-LINK: Home -> https://www.rbi.org.in/Home.aspx
+LINK: Home -> https://www.rbi.org.in/
 LINK: Notifications -> https://www.rbi.org.in/Scripts/NotificationUser.aspx
 LINK: Master Directions -> https://www.rbi.org.in/Scripts/BS_ViewMasterDirections.aspx
 LINK: Master Circulars -> https://www.rbi.org.in/Scripts/BS_ViewMasterCirculardetails.aspx
