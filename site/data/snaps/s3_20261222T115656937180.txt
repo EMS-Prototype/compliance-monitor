@@ -20,6 +20,20 @@ Draft Notifications/ Guidelines
 Index to RBI Circulars
 Circulars Withdrawn
 NOTIFICATIONS
+Dec 22, 2026
+Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026 242 kb
+Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026 217 kb
+Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026 267 kb
+Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026 258 kb
+Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026 260 kb
+Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026 239 kb
+Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026 264 kb
+Reserve Bank of India (Local Area Banks - Governance) Second Amendment Directions, 2026 221 kb
+Reserve Bank of India (Payments Banks - Governance) Second Amendment Directions, 2026 240 kb
+Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026 228 kb
+Reserve Bank of India (Commercial Banks - Governance) Second Amendment Directions, 2026 267 kb
+Dec 21, 2026
+Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026 401 kb
 Dec 15, 2026
 Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 223 kb
 Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 224 kb
@@ -46,22 +60,6 @@ Liquidity Adjustment Facility- Change in rates 373 kb
 Dec 03, 2026
 Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 202 kb
 Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment 294 kb
-Nov 30, 2026
-Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026 223 kb
-Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026 156 kb
-Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025) 126 kb
-Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 345 kb
-Nov 27, 2026
-Reserve Bank of India (Payment Banks - Know Your Customer) Amendment Directions, 2026 242 kb
-Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026 242 kb
-Reserve Bank of India (Regional Rural Banks - Know Your Customer) Second Amendment Directions, 2026 246 kb
-Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026 246 kb
-Reserve Bank of India (Small Finance Banks - Know Your Customer) Second Amendment Directions, 2026 246 kb
-Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026 242 kb
-Reserve Bank of India (White Label ATM Operators) Directions, 2026 230 kb
-Reserve Bank of India (Cash Withdrawal Transactions through Automated Teller Machines and Point of Sale Terminals) Directions, 2026 310 kb
-Reserve Bank of India (Digital Payments – Card-based transaction) Directions, 2026 433 kb
-Section 42(1) of the Reserve Bank of India Act, 1934 - Change in Daily Minimum Cash Reserve Maintenance Requirement 223 kb
 2026
 2025
 2024
@@ -74,8 +72,8 @@ Section 42(1) of the Reserve Bank of India Act, 1934 - Change in Daily Minimum C
 2017
 Archives
 Back to previous page
-Last Updated On: Dec 16, 2026
-MORE LINKS :
+Last Updated On: Dec 22, 2026
+MORE LINKS
 Bank Holidays
 Banking Glossary
 Citizen's Charter
@@ -92,7 +90,7 @@ Important Websites
 Opportunities@RBI
 RBI Clarifications
 RBI Kehta Hai
-RBI’s Vision and Values (652 KB)
+RBI’s Vision and Values (652 kb)
 Right to Information Act
 Tenders
 FOLLOW RBI
@@ -105,7 +103,7 @@ LinkedIn
 © Reserve Bank of India. All Rights Reserved.
 Sitemap | Disclaimer and Website Policies
 Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in
-Website last updated date: Dec 19, 2026
+Website last updated date: Dec 22, 2026
 Web Information Manager
 Accessibility Statement (133 KB) |Screen Reader and Accessibility Help
 Supports: Google Chrome 147+ | Firefox 150+ | Microsoft Edge Version 147+ | Safari 17+
@@ -214,6 +212,30 @@ LINK: Draft Notifications/ Guidelines -> https://www.rbi.org.in/Scripts/DraftNot
 LINK: Draft Directions (RE-wise) -> https://www.rbi.org.in/Scripts/BS_ViewREwiseDraftDirections.aspx
 LINK: Index to RBI Circulars -> https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx
 LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx
+LINK: Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13805&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT349E7A8C99482B84E258D2EE24571C43696.PDF
+LINK: Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13804&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT348AB7B0DEDA66E43A1AE5FFC8395EABB75.PDF
+LINK: Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13803&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT347188467BECA904213A4B980B340477B03.PDF
+LINK: Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13802&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3468A44592A82154A2C853A25DFEC7CF987.PDF
+LINK: Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13801&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3451056D7FD5F0C48F08BDE6F863D96300D.PDF
+LINK: Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13800&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT34400E4BA26F9CE4559963FE9D466750B86.PDF
+LINK: Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13799&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT34325C705544EE347A8B33E9027A896B9CC.PDF
+LINK: Reserve Bank of India (Local Area Banks - Governance) Second Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13798&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT342FD48E68AF16347C89E2D7B4C1A3198F6.PDF
+LINK: Reserve Bank of India (Payments Banks - Governance) Second Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13797&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT341BD7C712911254D179BDF4B36448935E6.PDF
+LINK: Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13796&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3400DB2F9CD822547869102BA4BA06A2326.PDF
+LINK: Reserve Bank of India (Commercial Banks - Governance) Second Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13795&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT339220B40EE3A3346808DA9AF3D758AA258.PDF
+LINK: Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13794&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/482MD899818B40F4949EB888F22F5E9D21197.PDF
 LINK: Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13793&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT338F7BC73C2361541FDB87391436C79FEDA.PDF
 LINK: Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13792&Mode=0
@@ -256,34 +278,6 @@ LINK: Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3219F5D939FF39D44DB8D424DEC4224904D.PDF
 LINK: Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13773&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI320F5687EE410C14F3192976DA802643D45.PDF
-LINK: Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13772&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT319FD2C87C4147E488DA7D8B56B8A007A9E.PDF
-LINK: Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Repeal Guidelines, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13771&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT318467DF6D94835493AAE771B18E92295FB.PDF
-LINK: Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025) -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13770&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/317NT618B4E4FC2484F6EAC2C55C8885BA5C8.PDF
-LINK: Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13769&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/480MD2CA163844BCE48D289AAA0874E148BB3.PDF
-LINK: Reserve Bank of India (Payment Banks - Know Your Customer) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13768&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI3160034F4085AC24678A877596FB6913F30.PDF
-LINK: Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13767&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT31549F0D9FEE2FD4B3F82B48E08FEE4C6FD.PDF
-LINK: Reserve Bank of India (Regional Rural Banks - Know Your Customer) Second Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13766&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI3145E619244785C4FBD902150185BB9994F.PDF
-LINK: Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13765&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3131A6E10F0F2D948FA91ED1E6CB60D6772.PDF
-LINK: Reserve Bank of India (Small Finance Banks - Know Your Customer) Second Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13764&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI3124A40B3EDFBCF4DAA920AC3E218C451BB.PDF
-LINK: Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13763&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT311F735490DD0924A92AEB17144557F391A.PDF
-LINK: Reserve Bank of India (White Label ATM Operators) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13762&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/MD4797B5FE2A6E13040789D13068AEBF7A964.PDF
-LINK: Reserve Bank of India (Cash Withdrawal Transactions through Automated Teller Machines and Point of Sale Terminals) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13761&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/MD478B97A8B21B85D417E96D2FA9EDC2A2A8E.PDF
-LINK: Reserve Bank of India (Digital Payments – Card-based transaction) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13760&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/477MD27112026EF6EF971FB54489288F4B731B409D9CE.PDF
-LINK: Section 42(1) of the Reserve Bank of India Act, 1934 - Change in Daily Minimum Cash Reserve Maintenance Requirement -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13759&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/310NTFF0FFDF6AF554020849CBE9D36E4E36E.PDF
 LINK: 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
 LINK: All Months -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
 LINK: January -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
@@ -807,7 +801,7 @@ LINK: Important Websites -> https://www.rbi.org.in/Scripts/OtherLinks.aspx
 LINK: Opportunities@RBI -> https://opportunities.rbi.org.in/scripts/index.aspx
 LINK: RBI Clarifications -> https://www.rbi.org.in/Scripts/rbi_clarification.aspx
 LINK: RBI Kehta Hai -> https://rbikehtahai.rbi.org.in/
-LINK: RBI’s Vision and Values (652 KB) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf
+LINK: RBI’s Vision and Values (652 kb) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf
 LINK: Right to Information Act -> https://www.rbi.org.in/Scripts/Righttoinfoact.aspx
 LINK: Tenders -> https://www.rbi.org.in/Scripts/BS_ViewTenders.aspx
 LINK: RSS -> https://www.rbi.org.in/Scripts/rss.aspx
