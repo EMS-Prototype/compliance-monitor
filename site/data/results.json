@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T11:50:02+00:00",
-  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/51578708065",
+  "generated_at": "2026-12-25T11:44:04+00:00",
+  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/51779606800",
   "summary": {
     "sources": 4,
     "ok": 4,
     "blocked": 0,
     "error": 0,
-    "pending_changes": 100
+    "pending_changes": 102
   },
   "sources": [
     {
@@ -17,10 +17,10 @@
       "url": "https://www.fssai.gov.in/notifications.php",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-24T11:49:26+00:00",
+      "last_checked_at": "2026-12-25T11:43:52+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-12-24T11:49:26+00:00",
+        "taken_at": "2026-12-25T11:43:52+00:00",
         "line_count": 180,
         "lines": [
           "मेन्यू",
@@ -64,9 +64,9 @@
           "2",
           "खाद्य सुरक्षा और मानक (लेबलिंग और प्रदर्शन) दूध के लोगो के ग्राफिक विनिर्देशों से संबंधित दूसरा संशोधन विनियम, 2026"
         ],
-        "screenshot": "snaps/s1_20261224T114926055771.jpg"
+        "screenshot": "snaps/s1_20261225T114352619517.jpg"
       },
-      "pending_changes": 48,
+      "pending_changes": 49,
       "handoffs": []
     },
     {
@@ -77,7 +77,7 @@
       "url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-24T11:49:34+00:00",
+      "last_checked_at": "2026-12-25T11:43:59+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-02T12:27:30+00:00",
@@ -137,11 +137,11 @@
       "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-24T11:50:01+00:00",
+      "last_checked_at": "2026-12-25T11:44:03+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-12-24T11:50:01+00:00",
-        "line_count": 818,
+        "taken_at": "2026-12-25T11:44:03+00:00",
+        "line_count": 820,
         "lines": [
           "Skip to main content",
           "Not Pressed",
@@ -166,9 +166,9 @@
           "Circulars Withdrawn",
           "NOTIFICATIONS",
           "Dec 24, 2026",
-          "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026 316 kb",
+          "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026 317 kb",
           "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026 227 kb",
-          "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026 320 kb",
+          "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026 316 kb",
           "Dec 22, 2026",
           "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026 242 kb",
           "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026 217 kb",
@@ -184,9 +184,9 @@
           "Dec 21, 2026",
           "Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026 401 kb"
         ],
-        "screenshot": "snaps/s3_20261224T115001212736.jpg"
+        "screenshot": "snaps/s3_20261225T114402973921.jpg"
       },
-      "pending_changes": 50,
+      "pending_changes": 51,
       "handoffs": []
     },
     {
@@ -197,7 +197,7 @@
       "url": "https://en.wikipedia.org/wiki/Goods_and_services_tax_(India)",
       "selector": "#mw-content-text",
       "status": "ok",
-      "last_checked_at": "2026-12-24T11:50:02+00:00",
+      "last_checked_at": "2026-12-25T11:44:04+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-28T13:26:13+00:00",
@@ -251,6 +251,24 @@
     }
   ],
   "changes": [
+    {
+      "id": 102,
+      "source_id": 3,
+      "source_name": "RBI notifications",
+      "detected_at": "2026-12-25T11:44:03+00:00",
+      "summary": "8 line(s) added, 6 removed. Added: Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026 317 kb | Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026 316 kb | MORE LINKS Removed: Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026 316 kb | Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026 320 kb | MORE LINKS :",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -23,5 +23,5 @@\n Dec 24, 2026\n-Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026 316 kb\n+Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026 317 kb\n Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026 227 kb\n-Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026 320 kb\n+Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026 316 kb\n Dec 22, 2026\n@@ -76,3 +76,3 @@\n Last Updated On: Dec 24, 2026\n-MORE LINKS :\n+MORE LINKS\n Bank Holidays\n@@ -93,3 +93,3 @@\n RBI Kehta Hai\n-RBI’s Vision and Values (652 KB)\n+RBI’s Vision and Values (652 kb)\n Right to Information Act\n@@ -106,3 +106,3 @@\n Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in\n-Website last updated date: Dec 24, 2026\n+Website last updated date: Dec 25, 2026\n Web Information Manager\n@@ -215,3 +215,5 @@\n LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx\n+LINK: Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13808&Mode=0\n LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/485MD188CA09AFA434EBF9CBB47A64AF8AD38.PDF\n+LINK: Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13807&Mode=0\n LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/484MD241220269420711B02724BCAA0968EF562A3B5BD.PDF\n@@ -803,3 +805,3 @@\n LINK: RBI Kehta Hai -> https://rbikehtahai.rbi.org.in/\n-LINK: RBI’s Vision and Values (652 KB) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf\n+LINK: RBI’s Vision and Values (652 kb) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf\n LINK: Right to Information Act -> https://www.rbi.org.in/Scripts/Righttoinfoact.aspx"
+    },
+    {
+      "id": 101,
+      "source_id": 1,
+      "source_name": "FSSAI notifications",
+      "detected_at": "2026-12-25T11:43:52+00:00",
+      "summary": "1 line(s) added, 1 removed. Added: अंतिम बार अद्यतन किया गयाः 25/12/2026 Removed: अंतिम बार अद्यतन किया गयाः 24/12/2026",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -97,3 +97,3 @@\n टिप्पणियों के लिए नोटिस\n-अंतिम बार अद्यतन किया गयाः 24/12/2026\n+अंतिम बार अद्यतन किया गयाः 25/12/2026\n एफ. एस. एस. ए. आई.-भारत के प्रत्येक नागरिक के लिए सुरक्षित और संपूर्ण भोजन सुनिश्चित करना"
+    },
     {
       "id": 100,
       "source_id": 3,
@@ -1132,24 +1150,6 @@
       "summary": "2 line(s) added, 2 removed. Added: Last Updated On: Nov 04, 2026 | Website last updated date: Nov 04, 2026 Removed: Last Updated On: Nov 03, 2026 | Website last updated date: Nov 03, 2026",
       "status": "pending",
       "diff": "--- previous\n+++ current\n@@ -55,3 +55,3 @@\n Back to previous page\n-Last Updated On: Nov 03, 2026\n+Last Updated On: Nov 04, 2026\n MORE LINKS\n@@ -86,3 +86,3 @@\n Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in\n-Website last updated date: Nov 03, 2026\n+Website last updated date: Nov 04, 2026\n Web Information Manager"
-    },
-    {
-      "id": 2,
-      "source_id": 1,
-      "source_name": "FSSAI notifications",
-      "detected_at": "2026-11-04T12:24:09+00:00",
-      "summary": "2 line(s) added, 2 removed. Added: Last Updated: 04/11/2026 | Last Updated : 03 Nov 2026 Removed: Last Updated: 02/11/2026 | Last Updated : 02 Nov 2026",
-      "status": "pending",
-      "diff": "--- previous\n+++ current\n@@ -96,3 +96,3 @@\n Notice for Comments\n-Last Updated: 02/11/2026\n+Last Updated: 04/11/2026\n FSSAI – Ensuring Safe and Wholesome Food for Every Citizen of India\n@@ -124,3 +124,3 @@\n © 2026 FSSAI. All Rights Reserved.\n-Last Updated : 02 Nov 2026\n+Last Updated : 03 Nov 2026\n LINK: Consumers -> https://www.fssai.gov.in/consumers"
-    },
-    {
-      "id": 1,
-      "source_id": 3,
-      "source_name": "RBI notifications",
-      "detected_at": "2026-11-03T12:12:43+00:00",
-      "summary": "9 line(s) added, 9 removed. Added: Nov 03, 2026 | Foreign Exchange Management (Export and Import of Goods and Services) (Second Amendment) Regulations, 2026 132 kb | Last Updated On: Nov 03, 2026 Removed: Oct 09, 2026 | Section 42(1) of the Reserve Bank of India Act, 1934 - Change in Daily Minimum Cash Reserve Maintenance Requirement 222 kb | Last Updated On: Oct 31, 2026",
-      "status": "pending",
-      "diff": "--- previous\n+++ current\n@@ -22,2 +22,4 @@\n NOTIFICATIONS\n+Nov 03, 2026\n+Foreign Exchange Management (Export and Import of Goods and Services) (Second Amendment) Regulations, 2026 132 kb\n Oct 30, 2026\n@@ -41,4 +43,2 @@\n Risk Management and Inter-Bank Dealings 312 kb\n-Oct 09, 2026\n-Section 42(1) of the Reserve Bank of India Act, 1934 - Change in Daily Minimum Cash Reserve Maintenance Requirement 222 kb\n 2026\n@@ -55,4 +55,4 @@\n Back to previous page\n-Last Updated On: Oct 31, 2026\n-MORE LINKS :\n+Last Updated On: Nov 03, 2026\n+MORE LINKS\n Bank Holidays\n@@ -73,3 +73,3 @@\n RBI Kehta Hai\n-RBI’s Vision and Values (652 KB)\n+RBI’s Vision and Values (652 kb)\n Right to Information Act\n@@ -86,3 +86,3 @@\n Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in\n-Website last updated date: Nov 02, 2026\n+Website last updated date: Nov 03, 2026\n Web Information Manager\n@@ -195,2 +195,4 @@\n LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx\n+LINK: Foreign Exchange Management (Export and Import of Goods and Services) (Second Amendment) Regulations, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13750&Mode=0\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/FEMA23RA03112026F5D7706996DD3493DAD9E0899C64D4793.PDF\n LINK: Implementation of Section 51A of UAPA, 1967: Updates to UNSC’s 1988 (2011) Taliban Sanctions List: Amendment of 05 Entries -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13749&Mode=0\n@@ -221,4 +223,2 @@\n LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/291NT8DE5483CA3F84609A0CA56720CD64103.PDF\n-LINK: Section 42(1) of the Reserve Bank of India Act, 1934 - Change in Daily Minimum Cash Reserve Maintenance Requirement -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13736&Mode=0\n-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT290D61DF2C36E9C4E04BF3619D3D462C893.PDF\n LINK: 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#\n@@ -746,3 +746,3 @@\n LINK: RBI Kehta Hai -> https://rbikehtahai.rbi.org.in/\n-LINK: RBI’s Vision and Values (652 KB) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf\n+LINK: RBI’s Vision and Values (652 kb) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf\n LINK: Right to Information Act -> https://www.rbi.org.in/Scripts/Righttoinfoact.aspx"
     }
   ]
 }

@@ -20,6 +20,10 @@ Draft Notifications/ Guidelines
 Index to RBI Circulars
 Circulars Withdrawn
 NOTIFICATIONS
+Dec 24, 2026
+Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026 317 kb
+Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026 227 kb
+Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026 316 kb
 Dec 22, 2026
 Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026 242 kb
 Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026 217 kb
@@ -27,10 +31,10 @@ Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amen
 Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026 258 kb
 Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026 260 kb
 Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026 239 kb
-Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026 264 kb
-Reserve Bank of India (Local Area Banks - Governance) Second Amendment Directions, 2026 221 kb
-Reserve Bank of India (Payments Banks - Governance) Second Amendment Directions, 2026 240 kb
-Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026 228 kb
+Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026 262 kb
+Reserve Bank of India (Local Area Banks - Governance) Second Amendment Directions, 2026 216 kb
+Reserve Bank of India (Payments Banks - Governance) Second Amendment Directions, 2026 238 kb
+Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026 223 kb
 Reserve Bank of India (Commercial Banks - Governance) Second Amendment Directions, 2026 267 kb
 Dec 21, 2026
 Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026 401 kb
@@ -57,9 +61,6 @@ Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 
 Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate 224 kb
 Standing Liquidity Facility for Primary Dealers 325 kb
 Liquidity Adjustment Facility- Change in rates 373 kb
-Dec 03, 2026
-Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 202 kb
-Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment 294 kb
 2026
 2025
 2024
@@ -72,8 +73,8 @@ Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) �
 2017
 Archives
 Back to previous page
-Last Updated On: Dec 22, 2026
-MORE LINKS :
+Last Updated On: Dec 24, 2026
+MORE LINKS
 Bank Holidays
 Banking Glossary
 Citizen's Charter
@@ -90,7 +91,7 @@ Important Websites
 Opportunities@RBI
 RBI Clarifications
 RBI Kehta Hai
-RBI’s Vision and Values (652 KB)
+RBI’s Vision and Values (652 kb)
 Right to Information Act
 Tenders
 FOLLOW RBI
@@ -103,7 +104,7 @@ LinkedIn
 © Reserve Bank of India. All Rights Reserved.
 Sitemap | Disclaimer and Website Policies
 Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in
-Website last updated date: Dec 23, 2026
+Website last updated date: Dec 25, 2026
 Web Information Manager
 Accessibility Statement (133 KB) |Screen Reader and Accessibility Help
 Supports: Google Chrome 147+ | Firefox 150+ | Microsoft Edge Version 147+ | Safari 17+
@@ -212,6 +213,11 @@ LINK: Draft Notifications/ Guidelines -> https://www.rbi.org.in/Scripts/DraftNot
 LINK: Draft Directions (RE-wise) -> https://www.rbi.org.in/Scripts/BS_ViewREwiseDraftDirections.aspx
 LINK: Index to RBI Circulars -> https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx
 LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx
+LINK: Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13808&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/485MD188CA09AFA434EBF9CBB47A64AF8AD38.PDF
+LINK: Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13807&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/484MD241220269420711B02724BCAA0968EF562A3B5BD.PDF
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/483MD234CE71310B5406C882267FD20999F9A.PDF
 LINK: Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13805&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT349E7A8C99482B84E258D2EE24571C43696.PDF
 LINK: Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13804&Mode=0
@@ -274,10 +280,6 @@ LINK: Standing Liquidity Facility for Primary Dealers -> https://www.rbi.org.in/
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT32366A794858143490B99E794EA3D85A239.PDF
 LINK: Liquidity Adjustment Facility- Change in rates -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13775&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT322F91B07DBE0674CE7966FC8FB121BC8ED.PDF
-LINK: Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13774&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3219F5D939FF39D44DB8D424DEC4224904D.PDF
-LINK: Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13773&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI320F5687EE410C14F3192976DA802643D45.PDF
 LINK: 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
 LINK: All Months -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
 LINK: January -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
@@ -801,7 +803,7 @@ LINK: Important Websites -> https://www.rbi.org.in/Scripts/OtherLinks.aspx
 LINK: Opportunities@RBI -> https://opportunities.rbi.org.in/scripts/index.aspx
 LINK: RBI Clarifications -> https://www.rbi.org.in/Scripts/rbi_clarification.aspx
 LINK: RBI Kehta Hai -> https://rbikehtahai.rbi.org.in/
-LINK: RBI’s Vision and Values (652 KB) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf
+LINK: RBI’s Vision and Values (652 kb) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf
 LINK: Right to Information Act -> https://www.rbi.org.in/Scripts/Righttoinfoact.aspx
 LINK: Tenders -> https://www.rbi.org.in/Scripts/BS_ViewTenders.aspx
 LINK: RSS -> https://www.rbi.org.in/Scripts/rss.aspx
