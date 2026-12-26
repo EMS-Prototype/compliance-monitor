@@ -21,9 +21,9 @@ Index to RBI Circulars
 Circulars Withdrawn
 NOTIFICATIONS
 Dec 24, 2026
-Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026 316 kb
+Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026 317 kb
 Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026 227 kb
-Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026 320 kb
+Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026 314 kb
 Dec 22, 2026
 Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026 242 kb
 Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026 217 kb
@@ -73,7 +73,7 @@ Liquidity Adjustment Facility- Change in rates 373 kb
 2017
 Archives
 Back to previous page
-Last Updated On: Dec 24, 2026
+Last Updated On: Dec 26, 2026
 MORE LINKS :
 Bank Holidays
 Banking Glossary
@@ -104,7 +104,7 @@ LinkedIn
 © Reserve Bank of India. All Rights Reserved.
 Sitemap | Disclaimer and Website Policies
 Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in
-Website last updated date: Dec 24, 2026
+Website last updated date: Dec 26, 2026
 Web Information Manager
 Accessibility Statement (133 KB) |Screen Reader and Accessibility Help
 Supports: Google Chrome 147+ | Firefox 150+ | Microsoft Edge Version 147+ | Safari 17+
@@ -213,8 +213,11 @@ LINK: Draft Notifications/ Guidelines -> https://www.rbi.org.in/Scripts/DraftNot
 LINK: Draft Directions (RE-wise) -> https://www.rbi.org.in/Scripts/BS_ViewREwiseDraftDirections.aspx
 LINK: Index to RBI Circulars -> https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx
 LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx
+LINK: Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13808&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/485MD188CA09AFA434EBF9CBB47A64AF8AD38.PDF
+LINK: Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13807&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/484MD241220269420711B02724BCAA0968EF562A3B5BD.PDF
+LINK: Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13806&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/483MD234CE71310B5406C882267FD20999F9A.PDF
 LINK: Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13805&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT349E7A8C99482B84E258D2EE24571C43696.PDF
