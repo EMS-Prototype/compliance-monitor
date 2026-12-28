@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T11:21:42+00:00",
-  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/52100835560",
+  "generated_at": "2026-12-28T13:36:57+00:00",
+  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/52305841824",
   "summary": {
     "sources": 4,
     "ok": 4,
     "blocked": 0,
     "error": 0,
-    "pending_changes": 105
+    "pending_changes": 107
   },
   "sources": [
     {
@@ -17,56 +17,56 @@
       "url": "https://www.fssai.gov.in/notifications.php",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-27T11:21:31+00:00",
+      "last_checked_at": "2026-12-28T13:36:46+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-12-27T11:21:31+00:00",
-        "line_count": 180,
+        "taken_at": "2026-12-28T13:36:46+00:00",
+        "line_count": 177,
         "lines": [
-          "मेन्यू",
-          "उपभोक्ता",
-          "खाद्य व्यवसाय",
-          "हितधारक",
-          "एफ. एस. एस. ए. आई. को जानें",
-          "मुखपृष्ठ",
+          "Menu",
+          "Consumers",
+          "Food Businesses",
+          "Stakeholders",
+          "Know FSSAI",
+          "Home",
           "/",
-          "खाद्य कानून और अधिसूचनाएँ",
+          "Food Laws & Notifications",
           "/",
-          "अधिसूचनाएँ",
-          "प्रिंट करें",
-          "खाद्य कानून और अधिसूचनाएँ",
-          "अधिसूचनाएँ",
-          "पुरालेख →",
-          "चुनें",
-          "टिप्पणियों के लिए नोटिस",
-          "मसौदा अधिसूचना",
-          "राजपत्र अधिसूचना",
-          "सामान्य अधिसूचना",
-          "डब्ल्यूटीओ टीबीटी अधिसूचना",
-          "डब्ल्यूटीओ एसपीएस अधिसूचनाएँ",
-          "खोजें",
-          "दिखाएँ",
+          "Notifications",
+          "Print",
+          "FOOD LAWS & NOTIFICATIONS",
+          "Notifications",
+          "Archive →",
+          "Select",
+          "Notice For Comments",
+          "Draft Notification",
+          "Gazette Notification",
+          "Ordinary Notification",
+          "WTO TBT Notification",
+          "WTO SPS Notifications",
+          "Search",
+          "Show",
           "10",
           "25",
           "50",
           "100",
-          "प्रविष्टियाँ",
-          "खोजेंः",
-          "एस. नं.",
-          "विषय/शीर्षक",
-          "तिथि",
-          "डाउनलोड करें",
+          "entries",
+          "Search:",
+          "S.NO.",
+          "SUBJECT / TITLE",
+          "DATE",
+          "DOWNLOAD",
           "1",
-          "बहुस्तरीय पैकेजिंग में रासायनिक रूप से पुनर्नवीनीकरण पॉलीओलिफिन और पुनर्नवीनीकरण पॉलीमेरिक सामग्री से संबंधित प्रावधान के संबंध में खाद्य सुरक्षा और मानक पैकेजिंग संशोधन विनियम, 2026 का मसौदा",
+          "Draft Food Safety and Standards Packaging Amendment Regulations, 2026 regarding the provision related to chemically recycled polyolefins and recycled polymeric materials in multilayer packaging",
           "02-11-2026",
-          "पीडीएफ [0.53 एमबी]",
-          "टिप्पणियाँ और सुझाव प्रस्तुत करने के लिए प्रारूप",
+          "PDF [0.53 MB]",
+          "Format for submitting the comments and suggestions",
           "2",
-          "खाद्य सुरक्षा और मानक (लेबलिंग और प्रदर्शन) दूध के लोगो के ग्राफिक विनिर्देशों से संबंधित दूसरा संशोधन विनियम, 2026"
+          "Food Safety and Standards (Labelling and Display) Second Amendment Regulations, 2026 relating to graphic specifications of milk logo"
         ],
-        "screenshot": "snaps/s1_20261227T112131906758.jpg"
+        "screenshot": "snaps/s1_20261228T133646237469.jpg"
       },
-      "pending_changes": 51,
+      "pending_changes": 52,
       "handoffs": []
     },
     {
@@ -77,7 +77,7 @@
       "url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-27T11:21:38+00:00",
+      "last_checked_at": "2026-12-28T13:36:52+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-02T12:27:30+00:00",
@@ -137,10 +137,10 @@
       "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-27T11:21:41+00:00",
+      "last_checked_at": "2026-12-28T13:36:56+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-12-26T11:13:18+00:00",
+        "taken_at": "2026-12-28T13:36:56+00:00",
         "line_count": 821,
         "lines": [
           "Skip to main content",
@@ -184,9 +184,9 @@
           "Dec 21, 2026",
           "Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026 401 kb"
         ],
-        "screenshot": "snaps/s3_20261226T111318166964.jpg"
+        "screenshot": "snaps/s3_20261228T133656068915.jpg"
       },
-      "pending_changes": 52,
+      "pending_changes": 53,
       "handoffs": []
     },
     {
@@ -197,7 +197,7 @@
       "url": "https://en.wikipedia.org/wiki/Goods_and_services_tax_(India)",
       "selector": "#mw-content-text",
       "status": "ok",
-      "last_checked_at": "2026-12-27T11:21:42+00:00",
+      "last_checked_at": "2026-12-28T13:36:57+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-28T13:26:13+00:00",
@@ -251,6 +251,24 @@
     }
   ],
   "changes": [
+    {
+      "id": 107,
+      "source_id": 3,
+      "source_name": "RBI notifications",
+      "detected_at": "2026-12-28T13:36:56+00:00",
+      "summary": "4 line(s) added, 4 removed. Added: MORE LINKS | RBI’s Vision and Values (652 kb) | Website last updated date: Dec 28, 2026 Removed: MORE LINKS : | RBI’s Vision and Values (652 KB) | Website last updated date: Dec 26, 2026",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -76,3 +76,3 @@\n Last Updated On: Dec 26, 2026\n-MORE LINKS :\n+MORE LINKS\n Bank Holidays\n@@ -93,3 +93,3 @@\n RBI Kehta Hai\n-RBI’s Vision and Values (652 KB)\n+RBI’s Vision and Values (652 kb)\n Right to Information Act\n@@ -106,3 +106,3 @@\n Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in\n-Website last updated date: Dec 26, 2026\n+Website last updated date: Dec 28, 2026\n Web Information Manager\n@@ -806,3 +806,3 @@\n LINK: RBI Kehta Hai -> https://rbikehtahai.rbi.org.in/\n-LINK: RBI’s Vision and Values (652 KB) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf\n+LINK: RBI’s Vision and Values (652 kb) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf\n LINK: Right to Information Act -> https://www.rbi.org.in/Scripts/Righttoinfoact.aspx"
+    },
+    {
+      "id": 106,
+      "source_id": 1,
+      "source_name": "FSSAI notifications",
+      "detected_at": "2026-12-28T13:36:46+00:00",
+      "summary": "129 line(s) added, 132 removed. Added: Menu | Consumers | Food Businesses Removed: मेन्यू | उपभोक्ता | खाद्य व्यवसाय",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -1,24 +1,24 @@\n-मेन्यू\n-उपभोक्ता\n-खाद्य व्यवसाय\n-हितधारक\n-एफ. एस. एस. ए. आई. को जानें\n-मुखपृष्ठ\n+Menu\n+Consumers\n+Food Businesses\n+Stakeholders\n+Know FSSAI\n+Home\n /\n-खाद्य कानून और अधिसूचनाएँ\n+Food Laws & Notifications\n /\n-अधिसूचनाएँ\n-प्रिंट करें\n-खाद्य कानून और अधिसूचनाएँ\n-अधिसूचनाएँ\n-पुरालेख →\n-चुनें\n-टिप्पणियों के लिए नोटिस\n-मसौदा अधिसूचना\n-राजपत्र अधिसूचना\n-सामान्य अधिसूचना\n-डब्ल्यूटीओ टीबीटी अधिसूचना\n-डब्ल्यूटीओ एसपीएस अधिसूचनाएँ\n-खोजें\n-दिखाएँ\n+Notifications\n+Print\n+FOOD LAWS & NOTIFICATIONS\n+Notifications\n+Archive →\n+Select\n+Notice For Comments\n+Draft Notification\n+Gazette Notification\n+Ordinary Notification\n+WTO TBT Notification\n+WTO SPS Notifications\n+Search\n+Show\n 10\n@@ -27,55 +27,55 @@\n 100\n-प्रविष्टियाँ\n-खोजेंः\n-एस. नं.\n-विषय/शीर्षक\n-तिथि\n-डाउनलोड करें\n+entries\n+Search:\n+S.NO.\n+SUBJECT / TITLE\n+DATE\n+DOWNLOAD\n 1\n-बहुस्तरीय पैकेजिंग में रासायनिक रूप से पुनर्नवीनीकरण पॉलीओलिफिन और पुनर्नवीनीकरण पॉलीमेरिक सामग्री से संबंधित प्रावधान के संबंध में खाद्य सुरक्षा और मानक पैकेजिंग संशोधन विनियम, 2026 का मसौदा\n+Draft Food Safety and Standards Packaging Amendment Regulations, 2026 regarding the provision related to chemically recycled polyolefins and recycled polymeric materials in multilayer packaging\n 02-11-2026\n-पीडीएफ [0.53 एमबी]\n-टिप्पणियाँ और सुझाव प्रस्तुत करने के लिए प्रारूप\n+PDF [0.53 MB]\n+Format for submitting the comments and suggestions\n 2\n-खाद्य सुरक्षा और मानक (लेबलिंग और प्रदर्शन) दूध के लोगो के ग्राफिक विनिर्देशों से संबंधित दूसरा संशोधन विनियम, 2026\n+Food Safety and Standards (Labelling and Display) Second Amendment Regulations, 2026 relating to graphic specifications of milk logo\n 06-11-2026\n-पीडीएफ [0.77 एमबी]\n+PDF [0.77 MB]\n 3\n-एफ. एस. एस. अधिनियम की धारा 43 (1) के तहत एन. ए. बी. एल. मान्यता प्राप्त प्रयोगशालाओं की राजपत्र अधिसूचना\n+Gazette Notification of NABL Accredited Laboratories under section 43(1) of FSS Act\n 05-11-2026\n-पीडीएफ [0.73 एमबी]\n+PDF [0.73 MB]\n 4\n-6 महीने की उम्र तक के शिशुओं के लिए सुक्रोज और फ्रुक्टोज के प्रतिबंध से संबंधित खाद्य सुरक्षा और मानक (शिशु पोषण के लिए खाद्य पदार्थ) संशोधन विनियम, 2026 का मसौदा\n+Draft Food Safety and Standards (Foods for Infant Nutrition) Amendment Regulations, 2026 relating to restriction of sucrose and fructose for infants up to the age of 6 months\n 15-10-2026\n-पीडीएफ [0.44 एमबी]\n-टिप्पणियाँ और सुझाव भेजने के लिए प्रारूप\n+PDF [0.44 MB]\n+Format for sending the comments and suggestions\n 5\n-चाय में कीटनाशक अवशेषों के एम. आर. एल. से संबंधित खाद्य सुरक्षा और मानक (संदूषक, विषाक्त पदार्थ और अवशेष) संशोधन विनियम, 2026 का मसौदा\n+Draft Food Safety and Standards (Contaminants, Toxins and Residues) Amendment Regulations, 2026 relating to the MRLs of Pesticide Residues in Tea\n 15-10-2026\n-पीडीएफ [0.43 एमबी]\n-टिप्पणियाँ और सुझाव भेजने के लिए प्रारूप\n-ऑनलाइन टिप्पणियां\n+PDF [0.43 MB]\n+Format for sending the comments and suggestions\n+Online Comments\n 6\n-एफ. एस. एस. अधिनियम की धारा 43 (1) के तहत एन. ए. बी. एल. मान्यता प्राप्त प्रयोगशालाओं की राजपत्र अधिसूचना\n+Gazette Notification of NABL Accredited Laboratories under section 43(1) of FSS Act\n 30-09-2026\n-पीडीएफ [0.60 एमबी]\n+PDF [0.60 MB]\n 7\n-शाकाहारी खाद्य उत्पादों के लिए निर्यातक देशों के मान्यता प्राप्त अधिकारियों द्वारा जारी किए जाने वाले प्रमाण पत्र से संबंधित खाद्य सुरक्षा और मानक (शाकाहारी खाद्य पदार्थ) संशोधन विनियम, 2026 की राजपत्र अधिसूचना\n+Gazette Notification of the Food Safety and Standards (Vegan Foods) Amendment Regulations, 2026 relating to the certificate to be issued by the recognized authorities of the exporting countries for Vegan food products\n 28-09-2026\n-पीडीएफ [0.79 एमबी]\n+PDF [0.79 MB]\n 8\n-एफ. एस. एस. अधिनियम की धारा 37 के साथ पठित धारा 10 की उप-धारा 5 के तहत फोर्टिफाइड राइस कर्नल के लिए अधिसूचित खाद्य सुरक्षा अधिकारियों की अधिसूचना रद्द करने के संबंध में राजपत्र अधिसूचना\n+Gazette Notification regarding de-notification of Food Safety Officers notified for Fortified Rice Kernel under Sub-Section 5 of Section 10 read with Section 37 of FSS Act\n 28-09-2026\n-पीडीएफ [0.58 एमब"
+    },
     {
       "id": 105,
       "source_id": 1,
@@ -1132,24 +1150,6 @@
       "summary": "1 line(s) added, 1 removed. Added: Last Updated: 07/11/2026 Removed: Last Updated: 06/11/2026",
       "status": "pending",
       "diff": "--- previous\n+++ current\n@@ -96,3 +96,3 @@\n Notice for Comments\n-Last Updated: 06/11/2026\n+Last Updated: 07/11/2026\n FSSAI – Ensuring Safe and Wholesome Food for Every Citizen of India"
-    },
-    {
-      "id": 7,
-      "source_id": 3,
-      "source_name": "RBI notifications",
-      "detected_at": "2026-11-06T12:21:51+00:00",
-      "summary": "7 line(s) added, 11 removed. Added: Nov 05, 2026 | Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators 374 kb | MORE LINKS Removed: Oct 10, 2026 | Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve 286 kb | Risk Management and Inter-Bank Dealings 312 kb",
-      "status": "pending",
-      "diff": "--- previous\n+++ current\n@@ -22,2 +22,4 @@\n NOTIFICATIONS\n+Nov 05, 2026\n+Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators 374 kb\n Nov 03, 2026\n@@ -40,5 +42,2 @@\n Risk Management and Inter-Bank Dealings 282 kb\n-Oct 10, 2026\n-Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve 286 kb\n-Risk Management and Inter-Bank Dealings 312 kb\n 2026\n@@ -56,3 +55,3 @@\n Last Updated On: Nov 05, 2026\n-MORE LINKS :\n+MORE LINKS\n Bank Holidays\n@@ -73,3 +72,3 @@\n RBI Kehta Hai\n-RBI’s Vision and Values (652 KB)\n+RBI’s Vision and Values (652 kb)\n Right to Information Act\n@@ -86,3 +85,3 @@\n Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in\n-Website last updated date: Nov 05, 2026\n+Website last updated date: Nov 06, 2026\n Web Information Manager\n@@ -195,2 +194,3 @@\n LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/475MDA65A2A40240B4510BB6301A33C9ECBFE.PDF\n LINK: Foreign Exchange Management (Export and Import of Goods and Services) (Second Amendment) Regulations, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13750&Mode=0\n@@ -219,6 +219,2 @@\n LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI293D62A07A6EF394B75BAB6BEBA6F159565.PDF\n-LINK: Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13738&Mode=0\n-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/292NT63009643AFA847A48C9A73F31E26175F.PDF\n-LINK: Risk Management and Inter-Bank Dealings -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13737&Mode=0\n-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/291NT8DE5483CA3F84609A0CA56720CD64103.PDF\n LINK: 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#\n@@ -746,3 +742,3 @@\n LINK: RBI Kehta Hai -> https://rbikehtahai.rbi.org.in/\n-LINK: RBI’s Vision and Values (652 KB) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf\n+LINK: RBI’s Vision and Values (652 kb) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf\n LINK: Right to Information Act -> https://www.rbi.org.in/Scripts/Righttoinfoact.aspx"
-    },
-    {
-      "id": 6,
-      "source_id": 1,
-      "source_name": "FSSAI notifications",
-      "detected_at": "2026-11-06T12:21:41+00:00",
-      "summary": "2 line(s) added, 2 removed. Added: Last Updated: 06/11/2026 | Last Updated : 06 Nov 2026 Removed: Last Updated: 05/11/2026 | Last Updated : 03 Nov 2026",
-      "status": "pending",
-      "diff": "--- previous\n+++ current\n@@ -96,3 +96,3 @@\n Notice for Comments\n-Last Updated: 05/11/2026\n+Last Updated: 06/11/2026\n FSSAI – Ensuring Safe and Wholesome Food for Every Citizen of India\n@@ -124,3 +124,3 @@\n © 2026 FSSAI. All Rights Reserved.\n-Last Updated : 03 Nov 2026\n+Last Updated : 06 Nov 2026\n LINK: Consumers -> https://www.fssai.gov.in/consumers"
     }
   ]
 }
