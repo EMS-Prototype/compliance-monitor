@@ -20,6 +20,17 @@ Draft Notifications/ Guidelines
 Index to RBI Circulars
 Circulars Withdrawn
 NOTIFICATIONS
+Dec 29, 2026
+Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 223 kb
+Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 221 kb
+Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 223 kb
+Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 230 kb
+Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 225 kb
+Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 220 kb
+Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 224 kb
+Government Sponsored Schemes - Implementation 251 kb
+Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026 151 kb
+Customer Service by Authorised Persons – Cross-border Transactions 300 kb
 Dec 24, 2026
 Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026 317 kb
 Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026 227 kb
@@ -55,12 +66,6 @@ Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in t
 Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district 385 kb
 Dec 08, 2026
 Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 169 kb
-Dec 04, 2026
-Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 417 kb
-Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 245 kb
-Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate 224 kb
-Standing Liquidity Facility for Primary Dealers 325 kb
-Liquidity Adjustment Facility- Change in rates 373 kb
 2026
 2025
 2024
@@ -73,7 +78,7 @@ Liquidity Adjustment Facility- Change in rates 373 kb
 2017
 Archives
 Back to previous page
-Last Updated On: Dec 26, 2026
+Last Updated On: Dec 29, 2026
 MORE LINKS :
 Bank Holidays
 Banking Glossary
@@ -104,7 +109,7 @@ LinkedIn
 © Reserve Bank of India. All Rights Reserved.
 Sitemap | Disclaimer and Website Policies
 Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in
-Website last updated date: Dec 26, 2026
+Website last updated date: Dec 29, 2026
 Web Information Manager
 Accessibility Statement (133 KB) |Screen Reader and Accessibility Help
 Supports: Google Chrome 147+ | Firefox 150+ | Microsoft Edge Version 147+ | Safari 17+
@@ -213,6 +218,26 @@ LINK: Draft Notifications/ Guidelines -> https://www.rbi.org.in/Scripts/DraftNot
 LINK: Draft Directions (RE-wise) -> https://www.rbi.org.in/Scripts/BS_ViewREwiseDraftDirections.aspx
 LINK: Index to RBI Circulars -> https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx
 LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx
+LINK: Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13818&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3592509EE8104A64D308617BF1B078CED0A.PDF
+LINK: Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13817&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT358AE51141256F74EB2A65525FA8F064F94.PDF
+LINK: Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13816&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT357330D76FF5A3045DFBEF73E9265A7CF34.PDF
+LINK: Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13815&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT356BFA829FCD20D43078A65061D245225F9.PDF
+LINK: Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13814&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT355A658A44F6A414A51BC618A0AFADBFBED.PDF
+LINK: Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13813&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3544F92577ADE02478CBDEBB56519D978B0.PDF
+LINK: Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13812&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3532E92186C024A4C988934D07041D07B78.PDF
+LINK: Government Sponsored Schemes - Implementation -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13811&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT352D0C28AC2DC5C4C8C95F85F0AB41A6189.PDF
+LINK: Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13810&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT351516C9A01E5DC4702AD0273AFDD216C85.PDF
+LINK: Customer Service by Authorised Persons – Cross-border Transactions -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13809&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI3503EA23F08B6BC429FB31034542EBB00FB.PDF
 LINK: Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13808&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/485MD188CA09AFA434EBF9CBB47A64AF8AD38.PDF
 LINK: Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13807&Mode=0
@@ -271,16 +296,6 @@ LINK: Re-organisation of districts in the NCT of Delhi - Lead Bank responsibilit
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI326F7421856E9ED4B54BE64EC3EF035F535.PDF
 LINK: Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13780&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/FEMA39650812202634A163EDD7A049878618D09B497B08CD.PDF
-LINK: Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13779&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/481MD0412202608B5237576CB42A1B20F7B2EAD66F3F0.PDF
-LINK: Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13778&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT325D84D5ADBC17A44FFB0615FF4731BD2DF.PDF
-LINK: Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13777&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT324A4E0A99BE8F2472B8C90FF984DAF6B59.PDF
-LINK: Standing Liquidity Facility for Primary Dealers -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13776&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT32366A794858143490B99E794EA3D85A239.PDF
-LINK: Liquidity Adjustment Facility- Change in rates -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13775&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT322F91B07DBE0674CE7966FC8FB121BC8ED.PDF
 LINK: 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
 LINK: All Months -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
 LINK: January -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T13:36:57+00:00",
-  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/52305841824",
+  "generated_at": "2026-12-29T12:56:09+00:00",
+  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/52525092020",
   "summary": {
     "sources": 4,
     "ok": 4,
     "blocked": 0,
     "error": 0,
-    "pending_changes": 107
+    "pending_changes": 109
   },
   "sources": [
     {
@@ -17,10 +17,10 @@
       "url": "https://www.fssai.gov.in/notifications.php",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-28T13:36:46+00:00",
+      "last_checked_at": "2026-12-29T12:55:58+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-12-28T13:36:46+00:00",
+        "taken_at": "2026-12-29T12:55:58+00:00",
         "line_count": 177,
         "lines": [
           "Menu",
@@ -64,9 +64,9 @@
           "2",
           "Food Safety and Standards (Labelling and Display) Second Amendment Regulations, 2026 relating to graphic specifications of milk logo"
         ],
-        "screenshot": "snaps/s1_20261228T133646237469.jpg"
+        "screenshot": "snaps/s1_20261229T125557976428.jpg"
       },
-      "pending_changes": 52,
+      "pending_changes": 53,
       "handoffs": []
     },
     {
@@ -77,7 +77,7 @@
       "url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-28T13:36:52+00:00",
+      "last_checked_at": "2026-12-29T12:56:04+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-02T12:27:30+00:00",
@@ -137,11 +137,11 @@
       "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-28T13:36:56+00:00",
+      "last_checked_at": "2026-12-29T12:56:08+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-12-28T13:36:56+00:00",
-        "line_count": 821,
+        "taken_at": "2026-12-29T12:56:08+00:00",
+        "line_count": 836,
         "lines": [
           "Skip to main content",
           "Not Pressed",
@@ -165,28 +165,28 @@
           "Index to RBI Circulars",
           "Circulars Withdrawn",
           "NOTIFICATIONS",
+          "Dec 29, 2026",
+          "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 223 kb",
+          "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 221 kb",
+          "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 223 kb",
+          "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 230 kb",
+          "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 225 kb",
+          "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 220 kb",
+          "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 224 kb",
+          "Government Sponsored Schemes - Implementation 251 kb",
+          "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026 151 kb",
+          "Customer Service by Authorised Persons – Cross-border Transactions 300 kb",
           "Dec 24, 2026",
           "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026 317 kb",
           "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026 227 kb",
           "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026 314 kb",
           "Dec 22, 2026",
           "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026 242 kb",
-          "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026 217 kb",
-          "Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026 267 kb",
-          "Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026 258 kb",
-          "Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026 260 kb",
-          "Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026 239 kb",
-          "Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026 262 kb",
-          "Reserve Bank of India (Local Area Banks - Governance) Second Amendment Directions, 2026 216 kb",
-          "Reserve Bank of India (Payments Banks - Governance) Second Amendment Directions, 2026 238 kb",
-          "Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026 223 kb",
-          "Reserve Bank of India (Commercial Banks - Governance) Second Amendment Directions, 2026 267 kb",
-          "Dec 21, 2026",
-          "Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026 401 kb"
+          "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026 217 kb"
         ],
-        "screenshot": "snaps/s3_20261228T133656068915.jpg"
+        "screenshot": "snaps/s3_20261229T125607987352.jpg"
       },
-      "pending_changes": 53,
+      "pending_changes": 54,
       "handoffs": []
     },
     {
@@ -197,7 +197,7 @@
       "url": "https://en.wikipedia.org/wiki/Goods_and_services_tax_(India)",
       "selector": "#mw-content-text",
       "status": "ok",
-      "last_checked_at": "2026-12-28T13:36:57+00:00",
+      "last_checked_at": "2026-12-29T12:56:09+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-28T13:26:13+00:00",
@@ -251,6 +251,24 @@
     }
   ],
   "changes": [
+    {
+      "id": 109,
+      "source_id": 3,
+      "source_name": "RBI notifications",
+      "detected_at": "2026-12-29T12:56:08+00:00",
+      "summary": "36 line(s) added, 21 removed. Added: Dec 29, 2026 | Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 223 kb | Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 221 kb Removed: Dec 04, 2026 | Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 417 kb | Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 245 kb",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -22,2 +22,13 @@\n NOTIFICATIONS\n+Dec 29, 2026\n+Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 223 kb\n+Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 221 kb\n+Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 223 kb\n+Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 230 kb\n+Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 225 kb\n+Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 220 kb\n+Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 224 kb\n+Government Sponsored Schemes - Implementation 251 kb\n+Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026 151 kb\n+Customer Service by Authorised Persons – Cross-border Transactions 300 kb\n Dec 24, 2026\n@@ -57,8 +68,2 @@\n Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 169 kb\n-Dec 04, 2026\n-Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 417 kb\n-Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026 245 kb\n-Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate 224 kb\n-Standing Liquidity Facility for Primary Dealers 325 kb\n-Liquidity Adjustment Facility- Change in rates 373 kb\n 2026\n@@ -75,4 +80,4 @@\n Back to previous page\n-Last Updated On: Dec 26, 2026\n-MORE LINKS\n+Last Updated On: Dec 29, 2026\n+MORE LINKS :\n Bank Holidays\n@@ -93,3 +98,3 @@\n RBI Kehta Hai\n-RBI’s Vision and Values (652 kb)\n+RBI’s Vision and Values (652 KB)\n Right to Information Act\n@@ -106,3 +111,3 @@\n Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in\n-Website last updated date: Dec 28, 2026\n+Website last updated date: Dec 29, 2026\n Web Information Manager\n@@ -215,2 +220,22 @@\n LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx\n+LINK: Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13818&Mode=0\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3592509EE8104A64D308617BF1B078CED0A.PDF\n+LINK: Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13817&Mode=0\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT358AE51141256F74EB2A65525FA8F064F94.PDF\n+LINK: Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13816&Mode=0\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT357330D76FF5A3045DFBEF73E9265A7CF34.PDF\n+LINK: Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13815&Mode=0\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT356BFA829FCD20D43078A65061D245225F9.PDF\n+LINK: Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13814&Mode=0\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT355A658A44F6A414A51BC618A0AFADBFBED.PDF\n+LINK: Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13813&Mode=0\n+LINK: -> https://rbidocs.rbi.org"
+    },
+    {
+      "id": 108,
+      "source_id": 1,
+      "source_name": "FSSAI notifications",
+      "detected_at": "2026-12-29T12:55:58+00:00",
+      "summary": "1 line(s) added, 1 removed. Added: Last Updated: 29/12/2026 Removed: Last Updated: 28/12/2026",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -97,3 +97,3 @@\n Notice for Comments\n-Last Updated: 28/12/2026\n+Last Updated: 29/12/2026\n FSSAI – Ensuring Safe and Wholesome Food for Every Citizen of India"
+    },
     {
       "id": 107,
       "source_id": 3,
@@ -1132,24 +1150,6 @@
       "summary": "1 line(s) added, 1 removed. Added: Last Updated: 08/11/2026 Removed: Last Updated: 07/11/2026",
       "status": "pending",
       "diff": "--- previous\n+++ current\n@@ -96,3 +96,3 @@\n Notice for Comments\n-Last Updated: 07/11/2026\n+Last Updated: 08/11/2026\n FSSAI – Ensuring Safe and Wholesome Food for Every Citizen of India"
-    },
-    {
-      "id": 9,
-      "source_id": 3,
-      "source_name": "RBI notifications",
-      "detected_at": "2026-11-07T11:15:22+00:00",
-      "summary": "6 line(s) added, 5 removed. Added: Last Updated On: Nov 07, 2026 | MORE LINKS : | RBI’s Vision and Values (652 KB) Removed: Last Updated On: Nov 05, 2026 | MORE LINKS | RBI’s Vision and Values (652 kb)",
-      "status": "pending",
-      "diff": "--- previous\n+++ current\n@@ -54,4 +54,4 @@\n Back to previous page\n-Last Updated On: Nov 05, 2026\n-MORE LINKS\n+Last Updated On: Nov 07, 2026\n+MORE LINKS :\n Bank Holidays\n@@ -72,3 +72,3 @@\n RBI Kehta Hai\n-RBI’s Vision and Values (652 kb)\n+RBI’s Vision and Values (652 KB)\n Right to Information Act\n@@ -85,3 +85,3 @@\n Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in\n-Website last updated date: Nov 06, 2026\n+Website last updated date: Nov 07, 2026\n Web Information Manager\n@@ -194,2 +194,3 @@\n LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx\n+LINK: Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13751&Mode=0\n LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/475MDA65A2A40240B4510BB6301A33C9ECBFE.PDF\n@@ -742,3 +743,3 @@\n LINK: RBI Kehta Hai -> https://rbikehtahai.rbi.org.in/\n-LINK: RBI’s Vision and Values (652 kb) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf\n+LINK: RBI’s Vision and Values (652 KB) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf\n LINK: Right to Information Act -> https://www.rbi.org.in/Scripts/Righttoinfoact.aspx"
-    },
-    {
-      "id": 8,
-      "source_id": 1,
-      "source_name": "FSSAI notifications",
-      "detected_at": "2026-11-07T11:15:12+00:00",
-      "summary": "1 line(s) added, 1 removed. Added: Last Updated: 07/11/2026 Removed: Last Updated: 06/11/2026",
-      "status": "pending",
-      "diff": "--- previous\n+++ current\n@@ -96,3 +96,3 @@\n Notice for Comments\n-Last Updated: 06/11/2026\n+Last Updated: 07/11/2026\n FSSAI – Ensuring Safe and Wholesome Food for Every Citizen of India"
     }
   ]
 }
