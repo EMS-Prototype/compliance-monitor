@@ -20,6 +20,8 @@ Draft Notifications/ Guidelines
 Index to RBI Circulars
 Circulars Withdrawn
 NOTIFICATIONS
+Dec 31, 2026
+Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal 299 kb
 Dec 29, 2026
 Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 223 kb
 Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 221 kb
@@ -41,12 +43,12 @@ Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026 
 Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026 267 kb
 Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026 258 kb
 Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026 260 kb
-Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026 239 kb
-Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026 262 kb
-Reserve Bank of India (Local Area Banks - Governance) Second Amendment Directions, 2026 216 kb
-Reserve Bank of India (Payments Banks - Governance) Second Amendment Directions, 2026 238 kb
-Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026 223 kb
-Reserve Bank of India (Commercial Banks - Governance) Second Amendment Directions, 2026 267 kb
+Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026 243 kb
+Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026 267 kb
+Reserve Bank of India (Local Area Banks - Governance) Second Amendment Directions, 2026 221 kb
+Reserve Bank of India (Payments Banks - Governance) Second Amendment Directions, 2026 243 kb
+Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026 228 kb
+Reserve Bank of India (Commercial Banks - Governance) Second Amendment Directions, 2026 272 kb
 Dec 21, 2026
 Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026 401 kb
 Dec 15, 2026
@@ -64,8 +66,6 @@ Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amend
 Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026 342 kb
 Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026 649 kb
 Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district 385 kb
-Dec 08, 2026
-Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 169 kb
 2026
 2025
 2024
@@ -78,8 +78,8 @@ Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 20
 2017
 Archives
 Back to previous page
-Last Updated On: Dec 29, 2026
-MORE LINKS :
+Last Updated On: Dec 31, 2026
+MORE LINKS
 Bank Holidays
 Banking Glossary
 Citizen's Charter
@@ -96,7 +96,7 @@ Important Websites
 Opportunities@RBI
 RBI Clarifications
 RBI Kehta Hai
-RBI’s Vision and Values (652 KB)
+RBI’s Vision and Values (652 kb)
 Right to Information Act
 Tenders
 FOLLOW RBI
@@ -109,7 +109,7 @@ LinkedIn
 © Reserve Bank of India. All Rights Reserved.
 Sitemap | Disclaimer and Website Policies
 Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in
-Website last updated date: Dec 29, 2026
+Website last updated date: Dec 31, 2026
 Web Information Manager
 Accessibility Statement (133 KB) |Screen Reader and Accessibility Help
 Supports: Google Chrome 147+ | Firefox 150+ | Microsoft Edge Version 147+ | Safari 17+
@@ -218,6 +218,8 @@ LINK: Draft Notifications/ Guidelines -> https://www.rbi.org.in/Scripts/DraftNot
 LINK: Draft Directions (RE-wise) -> https://www.rbi.org.in/Scripts/BS_ViewREwiseDraftDirections.aspx
 LINK: Index to RBI Circulars -> https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx
 LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx
+LINK: Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13819&Mode=0
+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT360B25255E717D74ACE83E554433BD0578A.PDF
 LINK: Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13818&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3592509EE8104A64D308617BF1B078CED0A.PDF
 LINK: Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13817&Mode=0
@@ -294,8 +296,6 @@ LINK: Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3279A4EF3511E8347C38CEDAB3E2650DB1A.PDF
 LINK: Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13781&Mode=0
 LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI326F7421856E9ED4B54BE64EC3EF035F535.PDF
-LINK: Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13780&Mode=0
-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/FEMA39650812202634A163EDD7A049878618D09B497B08CD.PDF
 LINK: 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
 LINK: All Months -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
 LINK: January -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#
@@ -819,7 +819,7 @@ LINK: Important Websites -> https://www.rbi.org.in/Scripts/OtherLinks.aspx
 LINK: Opportunities@RBI -> https://opportunities.rbi.org.in/scripts/index.aspx
 LINK: RBI Clarifications -> https://www.rbi.org.in/Scripts/rbi_clarification.aspx
 LINK: RBI Kehta Hai -> https://rbikehtahai.rbi.org.in/
-LINK: RBI’s Vision and Values (652 KB) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf
+LINK: RBI’s Vision and Values (652 kb) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf
 LINK: Right to Information Act -> https://www.rbi.org.in/Scripts/Righttoinfoact.aspx
 LINK: Tenders -> https://www.rbi.org.in/Scripts/BS_ViewTenders.aspx
 LINK: RSS -> https://www.rbi.org.in/Scripts/rss.aspx

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T12:12:01+00:00",
-  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/52746576122",
+  "generated_at": "2026-12-31T12:37:41+00:00",
+  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/52965847088",
   "summary": {
     "sources": 4,
     "ok": 4,
     "blocked": 0,
     "error": 0,
-    "pending_changes": 111
+    "pending_changes": 113
   },
   "sources": [
     {
@@ -17,10 +17,10 @@
       "url": "https://www.fssai.gov.in/notifications.php",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-30T12:11:50+00:00",
+      "last_checked_at": "2026-12-31T12:37:30+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-12-30T12:11:50+00:00",
+        "taken_at": "2026-12-31T12:37:30+00:00",
         "line_count": 177,
         "lines": [
           "Menu",
@@ -64,9 +64,9 @@
           "2",
           "Food Safety and Standards (Labelling and Display) Second Amendment Regulations, 2026 relating to graphic specifications of milk logo"
         ],
-        "screenshot": "snaps/s1_20261230T121150022327.jpg"
+        "screenshot": "snaps/s1_20261231T123730259478.jpg"
       },
-      "pending_changes": 54,
+      "pending_changes": 55,
       "handoffs": []
     },
     {
@@ -77,7 +77,7 @@
       "url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-30T12:11:56+00:00",
+      "last_checked_at": "2026-12-31T12:37:36+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-02T12:27:30+00:00",
@@ -137,10 +137,10 @@
       "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2026-12-30T12:12:00+00:00",
+      "last_checked_at": "2026-12-31T12:37:40+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2026-12-30T12:12:00+00:00",
+        "taken_at": "2026-12-31T12:37:40+00:00",
         "line_count": 836,
         "lines": [
           "Skip to main content",
@@ -165,6 +165,8 @@
           "Index to RBI Circulars",
           "Circulars Withdrawn",
           "NOTIFICATIONS",
+          "Dec 31, 2026",
+          "Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal 299 kb",
           "Dec 29, 2026",
           "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 223 kb",
           "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 221 kb",
@@ -180,13 +182,11 @@
           "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026 317 kb",
           "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026 227 kb",
           "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026 314 kb",
-          "Dec 22, 2026",
-          "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026 242 kb",
-          "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026 217 kb"
+          "Dec 22, 2026"
         ],
-        "screenshot": "snaps/s3_20261230T121200040670.jpg"
+        "screenshot": "snaps/s3_20261231T123740219088.jpg"
       },
-      "pending_changes": 55,
+      "pending_changes": 56,
       "handoffs": []
     },
     {
@@ -197,7 +197,7 @@
       "url": "https://en.wikipedia.org/wiki/Goods_and_services_tax_(India)",
       "selector": "#mw-content-text",
       "status": "ok",
-      "last_checked_at": "2026-12-30T12:12:01+00:00",
+      "last_checked_at": "2026-12-31T12:37:41+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-28T13:26:13+00:00",
@@ -251,6 +251,24 @@
     }
   ],
   "changes": [
+    {
+      "id": 113,
+      "source_id": 3,
+      "source_name": "RBI notifications",
+      "detected_at": "2026-12-31T12:37:40+00:00",
+      "summary": "6 line(s) added, 6 removed. Added: Dec 31, 2026 | Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal 299 kb | Last Updated On: Dec 31, 2026 Removed: Dec 08, 2026 | Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 169 kb | Last Updated On: Dec 30, 2026",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -22,2 +22,4 @@\n NOTIFICATIONS\n+Dec 31, 2026\n+Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal 299 kb\n Dec 29, 2026\n@@ -66,4 +68,2 @@\n Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district 385 kb\n-Dec 08, 2026\n-Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 169 kb\n 2026\n@@ -80,3 +80,3 @@\n Back to previous page\n-Last Updated On: Dec 30, 2026\n+Last Updated On: Dec 31, 2026\n MORE LINKS\n@@ -111,3 +111,3 @@\n Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in\n-Website last updated date: Dec 30, 2026\n+Website last updated date: Dec 31, 2026\n Web Information Manager\n@@ -220,2 +220,4 @@\n LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx\n+LINK: Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13819&Mode=0\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT360B25255E717D74ACE83E554433BD0578A.PDF\n LINK: Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13818&Mode=0\n@@ -296,4 +298,2 @@\n LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI326F7421856E9ED4B54BE64EC3EF035F535.PDF\n-LINK: Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13780&Mode=0\n-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/FEMA39650812202634A163EDD7A049878618D09B497B08CD.PDF\n LINK: 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#"
+    },
+    {
+      "id": 112,
+      "source_id": 1,
+      "source_name": "FSSAI notifications",
+      "detected_at": "2026-12-31T12:37:30+00:00",
+      "summary": "2 line(s) added, 2 removed. Added: Last Updated: 31/12/2026 | Last Updated : 30 Dec 2026 Removed: Last Updated: 30/12/2026 | Last Updated : 28 Dec 2026",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -97,3 +97,3 @@\n Notice for Comments\n-Last Updated: 30/12/2026\n+Last Updated: 31/12/2026\n FSSAI – Ensuring Safe and Wholesome Food for Every Citizen of India\n@@ -126,3 +126,3 @@\n © 2026 FSSAI. All Rights Reserved.\n-Last Updated : 28 Dec 2026\n+Last Updated : 30 Dec 2026\n LINK: Consumers -> https://www.fssai.gov.in/consumers"
+    },
     {
       "id": 111,
       "source_id": 3,
@@ -1132,24 +1150,6 @@
       "summary": "5 line(s) added, 5 removed. Added: Last Updated On: Nov 09, 2026 | MORE LINKS : | RBI’s Vision and Values (652 KB) Removed: Last Updated On: Nov 07, 2026 | MORE LINKS | RBI’s Vision and Values (652 kb)",
       "status": "pending",
       "diff": "--- previous\n+++ current\n@@ -54,4 +54,4 @@\n Back to previous page\n-Last Updated On: Nov 07, 2026\n-MORE LINKS\n+Last Updated On: Nov 09, 2026\n+MORE LINKS :\n Bank Holidays\n@@ -72,3 +72,3 @@\n RBI Kehta Hai\n-RBI’s Vision and Values (652 kb)\n+RBI’s Vision and Values (652 KB)\n Right to Information Act\n@@ -85,3 +85,3 @@\n Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in\n-Website last updated date: Nov 07, 2026\n+Website last updated date: Nov 09, 2026\n Web Information Manager\n@@ -743,3 +743,3 @@\n LINK: RBI Kehta Hai -> https://rbikehtahai.rbi.org.in/\n-LINK: RBI’s Vision and Values (652 kb) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf\n+LINK: RBI’s Vision and Values (652 KB) -> https://rbidocs.rbi.org.in/rdocs/content/pdfs/Utkarsh202910042026.pdf\n LINK: Right to Information Act -> https://www.rbi.org.in/Scripts/Righttoinfoact.aspx"
-    },
-    {
-      "id": 13,
-      "source_id": 1,
-      "source_name": "FSSAI notifications",
-      "detected_at": "2026-11-09T13:13:31+00:00",
-      "summary": "1 line(s) added, 1 removed. Added: Last Updated: 09/11/2026 Removed: Last Updated: 08/11/2026",
-      "status": "pending",
-      "diff": "--- previous\n+++ current\n@@ -96,3 +96,3 @@\n Notice for Comments\n-Last Updated: 08/11/2026\n+Last Updated: 09/11/2026\n FSSAI – Ensuring Safe and Wholesome Food for Every Citizen of India"
-    },
-    {
-      "id": 12,
-      "source_id": 4,
-      "source_name": "Reference: GST in India (Wikipedia)",
-      "detected_at": "2026-11-08T11:26:57+00:00",
-      "summary": "7 line(s) added, 0 removed. Added: LINK: -> https://en.wikipedia.org/wiki/File:Wiktionary-logo-en-v2.svg | LINK: -> https://en.wikipedia.org/wiki/File:Wikibooks-logo.svg | LINK: -> https://en.wikipedia.org/wiki/File:Wikisource-logo.svg",
-      "status": "pending",
-      "diff": "--- previous\n+++ current\n@@ -18,10 +18,17 @@\n LINK: sister projects -> https://en.wikipedia.org/wiki/Special:SiteMatrix\n+LINK: -> https://en.wikipedia.org/wiki/File:Wiktionary-logo-en-v2.svg\n LINK: Wiktionary -> https://en.wiktionary.org/wiki/Special:Search/Goods_and_services_tax_(India)\n+LINK: -> https://en.wikipedia.org/wiki/File:Wikibooks-logo.svg\n LINK: Wikibooks -> https://en.wikibooks.org/wiki/Special:Search/Goods_and_services_tax_(India)\n LINK: Wikiquote -> https://en.wikiquote.org/wiki/Special:Search/Goods_and_services_tax_(India)\n+LINK: -> https://en.wikipedia.org/wiki/File:Wikisource-logo.svg\n LINK: Wikisource -> https://en.wikisource.org/wiki/Special:Search/Goods_and_services_tax_(India)\n+LINK: -> https://en.wikipedia.org/wiki/File:Wikiversity_logo_2017.svg\n LINK: Wikiversity -> https://en.wikiversity.org/wiki/Special:Search/Goods_and_services_tax_(India)\n+LINK: -> https://en.wikipedia.org/wiki/File:Commons-logo.svg\n LINK: Commons -> https://commons.wikimedia.org/wiki/Special:Search/Goods_and_services_tax_(India)\n+LINK: -> https://en.wikipedia.org/wiki/File:Wikivoyage-Logo-v3-icon.svg\n LINK: Wikivoyage -> https://en.wikivoyage.org/wiki/Special:Search/Goods_and_services_tax_(India)\n LINK: Wikidata -> https://www.wikidata.org/wiki/Special:Search/Goods_and_services_tax_(India)\n+LINK: -> https://en.wikipedia.org/wiki/File:Wikispecies-logo.svg\n LINK: Wikispecies -> https://species.wikimedia.org/wiki/Special:Search/Goods_and_services_tax_(India)"
     }
   ]
 }
