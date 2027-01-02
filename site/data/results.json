@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T13:03:37+00:00",
-  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/53142254036",
+  "generated_at": "2027-01-02T11:41:26+00:00",
+  "run_url": "https://github.com/EMS-Prototype/compliance-monitor/actions/runs/53292244349",
   "summary": {
     "sources": 4,
     "ok": 4,
     "blocked": 0,
     "error": 0,
-    "pending_changes": 115
+    "pending_changes": 117
   },
   "sources": [
     {
@@ -17,10 +17,10 @@
       "url": "https://www.fssai.gov.in/notifications.php",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2027-01-01T13:03:27+00:00",
+      "last_checked_at": "2027-01-02T11:41:01+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2027-01-01T13:03:27+00:00",
+        "taken_at": "2027-01-02T11:41:01+00:00",
         "line_count": 177,
         "lines": [
           "Menu",
@@ -64,9 +64,9 @@
           "2",
           "Food Safety and Standards (Labelling and Display) Second Amendment Regulations, 2026 relating to graphic specifications of milk logo"
         ],
-        "screenshot": "snaps/s1_20270101T130327241138.jpg"
+        "screenshot": "snaps/s1_20270102T114101225778.jpg"
       },
-      "pending_changes": 56,
+      "pending_changes": 57,
       "handoffs": []
     },
     {
@@ -77,7 +77,7 @@
       "url": "https://cbic-gst.gov.in/hindi/central-tax-rate.html",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2027-01-01T13:03:33+00:00",
+      "last_checked_at": "2027-01-02T11:41:07+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-02T12:27:30+00:00",
@@ -137,20 +137,56 @@
       "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
       "selector": "",
       "status": "ok",
-      "last_checked_at": "2027-01-01T13:03:36+00:00",
+      "last_checked_at": "2027-01-02T11:41:25+00:00",
       "last_error": null,
       "latest": {
-        "taken_at": "2027-01-01T13:03:36+00:00",
-        "line_count": 4,
+        "taken_at": "2027-01-02T11:41:25+00:00",
+        "line_count": 353,
         "lines": [
-          "The requested URL was rejected. Please consult with your administrator.",
-          "Your support ID is: 1128561306948540270",
-          "[Go Back]",
-          "LINK: [Go Back] -> javascript:history.back();"
+          "Skip to main content",
+          "About Us",
+          "Press Releases",
+          "Classic Website",
+          "Search the Reserve Bank of India",
+          "Search",
+          "Menu",
+          "Continue excellence while enabling a stable, inclusive and technologically robust financial system",
+          "RBI's Vision Statement (Utkarsh 2029)",
+          "Citizen's Centre",
+          "Research & Statistics",
+          "Speeches & Media Interactions",
+          "Regulatory Hub",
+          "Governor’s Desk",
+          "“We will remain focused on our primary mandate of maintaining price stability and meeting our target of 4% headline inflation over the medium term”",
+          "Shri Sanjay Malhotra",
+          "Governor",
+          "Speeches",
+          ", Governor’s Desk",
+          "Interviews",
+          ", Governor’s Desk",
+          "Monetary Policy Statements",
+          ", Governor’s Desk",
+          "Governors through the years",
+          "Current Rates",
+          "Policy",
+          "Rates",
+          "Reserve",
+          "Ratios",
+          "Exchange",
+          "Rates",
+          "Lending/",
+          "Deposit Rates",
+          "Market",
+          "Trends",
+          "Policy Repo Rate",
+          "6.00%",
+          "Standing Deposit Facility (SDF) Rate",
+          "5.75%",
+          "Marginal Standing Facility (MSF) Rate"
         ],
-        "screenshot": "snaps/s3_20270101T130336045757.jpg"
+        "screenshot": "snaps/s3_20270102T114125737038.jpg"
       },
-      "pending_changes": 57,
+      "pending_changes": 58,
       "handoffs": []
     },
     {
@@ -161,7 +197,7 @@
       "url": "https://en.wikipedia.org/wiki/Goods_and_services_tax_(India)",
       "selector": "#mw-content-text",
       "status": "ok",
-      "last_checked_at": "2027-01-01T13:03:37+00:00",
+      "last_checked_at": "2027-01-02T11:41:26+00:00",
       "last_error": null,
       "latest": {
         "taken_at": "2026-11-28T13:26:13+00:00",
@@ -215,6 +251,24 @@
     }
   ],
   "changes": [
+    {
+      "id": 117,
+      "source_id": 3,
+      "source_name": "RBI notifications",
+      "detected_at": "2027-01-02T11:41:25+00:00",
+      "summary": "353 line(s) added, 4 removed. Added: Skip to main content | About Us | Press Releases Removed: The requested URL was rejected. Please consult with your administrator. | Your support ID is: 1128561306948540270 | [Go Back]",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -1,4 +1,353 @@\n-The requested URL was rejected. Please consult with your administrator.\n-Your support ID is: 1128561306948540270\n-[Go Back]\n-LINK: [Go Back] -> javascript:history.back();\n+Skip to main content\n+About Us\n+Press Releases\n+Classic Website\n+Search the Reserve Bank of India\n+Search\n+Menu\n+Continue excellence while enabling a stable, inclusive and technologically robust financial system\n+RBI's Vision Statement (Utkarsh 2029)\n+Citizen's Centre\n+Research & Statistics\n+Speeches & Media Interactions\n+Regulatory Hub\n+Governor’s Desk\n+“We will remain focused on our primary mandate of maintaining price stability and meeting our target of 4% headline inflation over the medium term”\n+Shri Sanjay Malhotra\n+Governor\n+Speeches\n+, Governor’s Desk\n+Interviews\n+, Governor’s Desk\n+Monetary Policy Statements\n+, Governor’s Desk\n+Governors through the years\n+Current Rates\n+Policy\n+Rates\n+Reserve\n+Ratios\n+Exchange\n+Rates\n+Lending/\n+Deposit Rates\n+Market\n+Trends\n+Policy Repo Rate\n+6.00%\n+Standing Deposit Facility (SDF) Rate\n+5.75%\n+Marginal Standing Facility (MSF) Rate\n+6.25%\n+Bank Rate\n+6.25%\n+Fixed Reverse Repo Rate\n+3.35%\n+View All\n+View All Policy Rates\n+Latest Updates\n+Press Releases\n+|\n+January 01, 2027\n+Press Releases,\n+AUCTION OF STATE GOVERNMENT SECURITIES\n+, January 01, 2027\n+Press Releases\n+|\n+January 01, 2027\n+Press Releases,\n+Indicative Calendar of Market borrowings by State Governments/ Union Territories for the Quarter January – March 2027\n+, January 01, 2027\n+Press Releases\n+|\n+January 01, 2027\n+Press Releases,\n+Rate of Interest on Floating Rate Savings Bond, 2020 (Taxable) – FRSB 2020(T) for the Period January 01, 2027 – June 30, 2027\n+, January 01, 2027\n+Press Releases\n+|\n+January 01, 2027\n+Press Releases,\n+Processing of Applications Received Under the Citizen’s Charter - Status as on December 31, 2026\n+, January 01, 2027\n+Weekly Statistical Supplement\n+|\n+January 01, 2027\n+Weekly Statistical Supplement,\n+Reserve Bank of India-Liabilities and Assets\n+, January 01, 2027\n+Press Releases\n+|\n+January 01, 2027\n+Press Releases,\n+Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract\n+, January 01, 2027\n+Press Releases\n+|\n+January 01, 2027\n+Press Releases,\n+Calendar for Auction of Government of India Treasury Bills\n+, January 01, 2027\n+Press Releases\n+|\n+January 01, 2027\n+Press Releases,\n+Government Stock - Full Auction Results\n+, January 01, 2027\n+Press Releases\n+|\n+January 01, 2027\n+Press Releases,\n+Government Stock - Auction Results: Cut-off\n+, January 01, 2027\n+Press Releases\n+|\n+January 01, 2027\n+Press Releases,\n+RBI appoints Smt. Reeny Ajith as new Executive Director\n+, January 01, 2027\n+View All\n+View All What’s New\n+Bank Holidays\n+Important Websites\n+Tenders\n+Contact Us\n+Opportunities\n+Follow Us\n+Need Help\n+helpdoc[at]rbi[dot]org[dot]in\n+helpdoc at rbi dot org dot in\n+Coming soon\n+Mobile Application for RBI Website\n+Sitemap\n+Disclaimer and Website Policies\n+Website Information Manager\n+Screen Reader and Accessibility Help\n+Last reviewed and updated on 2 January 2027\n+© 2026 Reserve Bank of India. All Rights Reserved Website owned and managed by Reserve Bank of India\n+भारतीय रिज़र्व बैंक की आधिकारिक वेबसाइट में आपका स्वागत है\n+Welcome to the Revamped Official Website of the Reserve Bank of India\n+भारतीय रिज़र्व बैंक की नवीनीकृत आधिकारिक वेबसाइट मैं आपका स्वागत है\n+Select your Preferred Language to Access the Website\n+मेरा चयनित विकल्प याद रखें / Remember my choice\n+हिंदी\n+English\n+Close\n+LINK: Skip to main content -> https://www.rbi.org.in/#main-content\n+LINK: -> https://www.rbi.org.in/\n+LINK: Press Releases -> https://www.rbi.org.in/press-releases\n+LINK: Classic Website -> https://web.rbi.org.in/\n+LINK: English -> https://www.rbi.org.in/\n+LINK: हिन्दी -> https://www.rbi.org.in/hi\n+LINK: -> https://www.rbi.org.in/about-us\n+LINK: -> https://www.rbi.org.in/about-us/central-board\n+LINK: -> https://media.rbi.org.in/rbi/about-us/Utkarsh202910042026.pdf\n+LINK: -> https://www.rbi.o"
+    },
+    {
+      "id": 116,
+      "source_id": 1,
+      "source_name": "FSSAI notifications",
+      "detected_at": "2027-01-02T11:41:01+00:00",
+      "summary": "2 line(s) added, 2 removed. Added: Last Updated: 02/01/2027 | Last Updated : 02 Jan 2027 Removed: Last Updated: 01/01/2027 | Last Updated : 01 Jan 2027",
+      "status": "pending",
+      "diff": "--- previous\n+++ current\n@@ -97,3 +97,3 @@\n Notice for Comments\n-Last Updated: 01/01/2027\n+Last Updated: 02/01/2027\n FSSAI – Ensuring Safe and Wholesome Food for Every Citizen of India\n@@ -126,3 +126,3 @@\n © 2026 FSSAI. All Rights Reserved.\n-Last Updated : 01 Jan 2027\n+Last Updated : 02 Jan 2027\n LINK: Consumers -> https://www.fssai.gov.in/consumers"
+    },
     {
       "id": 115,
       "source_id": 3,
@@ -1096,24 +1150,6 @@
       "summary": "2 line(s) added, 2 removed. Added: Last Updated: 12/11/2026 | Last Updated : 12 Nov 2026 Removed: Last Updated: 10/11/2026 | Last Updated : 10 Nov 2026",
       "status": "pending",
       "diff": "--- previous\n+++ current\n@@ -96,3 +96,3 @@\n Notice for Comments\n-Last Updated: 10/11/2026\n+Last Updated: 12/11/2026\n FSSAI – Ensuring Safe and Wholesome Food for Every Citizen of India\n@@ -124,3 +124,3 @@\n © 2026 FSSAI. All Rights Reserved.\n-Last Updated : 10 Nov 2026\n+Last Updated : 12 Nov 2026\n LINK: Consumers -> https://www.fssai.gov.in/consumers"
-    },
-    {
-      "id": 17,
-      "source_id": 3,
-      "source_name": "RBI notifications",
-      "detected_at": "2026-11-11T12:01:27+00:00",
-      "summary": "5 line(s) added, 6 removed. Added: Nov 11, 2026 | Reserve Bank of India (Domestic Money Transfer) Directions, 2026 189 kb | Last Updated On: Nov 11, 2026 Removed: Oct 12, 2026 | Risk Management and Inter-Bank Dealings 282 kb | Last Updated On: Nov 10, 2026",
-      "status": "pending",
-      "diff": "--- previous\n+++ current\n@@ -22,2 +22,4 @@\n NOTIFICATIONS\n+Nov 11, 2026\n+Reserve Bank of India (Domestic Money Transfer) Directions, 2026 189 kb\n Nov 05, 2026\n@@ -40,4 +42,2 @@\n Reserve Bank of India (Commercial Banks - Miscellaneous) Second Amendment Directions, 2026 262 kb\n-Oct 12, 2026\n-Risk Management and Inter-Bank Dealings 282 kb\n 2026\n@@ -54,3 +54,3 @@\n Back to previous page\n-Last Updated On: Nov 10, 2026\n+Last Updated On: Nov 11, 2026\n MORE LINKS :\n@@ -85,3 +85,3 @@\n Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in\n-Website last updated date: Nov 10, 2026\n+Website last updated date: Nov 11, 2026\n Web Information Manager\n@@ -194,2 +194,3 @@\n LINK: Circulars Withdrawn -> https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx\n+LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/476MDDC5A297B05094F8096910FE97E1AD34D.PDF\n LINK: Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13751&Mode=0\n@@ -218,4 +219,2 @@\n LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/294NT8A37BD7CAFB1463E8FCD9E5CC9F4D45B.PDF\n-LINK: Risk Management and Inter-Bank Dealings -> https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13739&Mode=0\n-LINK: -> https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI293D62A07A6EF394B75BAB6BEBA6F159565.PDF\n LINK: 2026 -> https://www.rbi.org.in/Scripts/NotificationUser.aspx#"
-    },
-    {
-      "id": 16,
-      "source_id": 3,
-      "source_name": "RBI notifications",
-      "detected_at": "2026-11-10T12:55:26+00:00",
-      "summary": "2 line(s) added, 2 removed. Added: Last Updated On: Nov 10, 2026 | Website last updated date: Nov 10, 2026 Removed: Last Updated On: Nov 09, 2026 | Website last updated date: Nov 09, 2026",
-      "status": "pending",
-      "diff": "--- previous\n+++ current\n@@ -54,3 +54,3 @@\n Back to previous page\n-Last Updated On: Nov 09, 2026\n+Last Updated On: Nov 10, 2026\n MORE LINKS :\n@@ -85,3 +85,3 @@\n Website owned and managed by Reserve Bank of India. Contact us on helpdoc[at]rbi[dot]org[dot]in\n-Website last updated date: Nov 09, 2026\n+Website last updated date: Nov 10, 2026\n Web Information Manager"
     }
   ]
 }
